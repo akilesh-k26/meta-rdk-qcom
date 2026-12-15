@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-hapd-supp "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc libmnl libnl openssl"
 PACKAGES = "qca-hapd-supp-dbg qca-hapd-supp-staticdev qca-hapd-supp-dev qca-hapd-supp-doc qca-hapd-supp-locale qca-hapd-supp"
 PACKAGES_DYNAMIC = "^qca-hapd-supp-locale-.*"

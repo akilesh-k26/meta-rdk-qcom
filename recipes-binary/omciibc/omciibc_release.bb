@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "omciibc "
-inherit prebuilt
 PACKAGES = "omciibc-src omciibc-dbg omciibc-staticdev omciibc-dev omciibc-doc omciibc-locale  omciibc"
 PACKAGES_DYNAMIC = "^omciibc-locale-.*"
 SRC_URI = ""

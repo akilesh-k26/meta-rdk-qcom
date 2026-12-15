@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-afc-files "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash"
 PACKAGES = "qca-afc-files-dbg qca-afc-files-staticdev qca-afc-files-dev qca-afc-files-doc qca-afc-files-locale qca-afc-files"
 PACKAGES_DYNAMIC = "^qca-afc-files-locale-.*"

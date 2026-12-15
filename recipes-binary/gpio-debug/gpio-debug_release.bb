@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "gpio-debug "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += ""
 PACKAGES = "gpio-debug-dbg gpio-debug-staticdev gpio-debug-dev gpio-debug-doc gpio-debug-locale gpio-debug"
 PACKAGES_DYNAMIC = "^gpio-debug-locale-.*"

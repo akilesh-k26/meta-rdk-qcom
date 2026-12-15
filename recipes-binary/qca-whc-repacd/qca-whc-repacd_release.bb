@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-whc-repacd "
-inherit prebuilt
 PACKAGES = "qca-whc-repacd-src qca-whc-repacd-dbg qca-whc-repacd-staticdev qca-whc-repacd-dev qca-whc-repacd-doc qca-whc-repacd-locale  qca-whc-repacd"
 PACKAGES_DYNAMIC = "^qca-whc-repacd-locale-.*"
 SRC_URI = ""

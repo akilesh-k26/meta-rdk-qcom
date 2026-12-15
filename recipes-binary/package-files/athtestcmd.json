@@ -1,0 +1,15 @@
+{
+  "athtestcmd": [
+    "/usr/lib/libtlvcmdrsp2.so",
+    "/usr/lib/libtlvencoder2.so",
+    "/usr/lib/libtlvparser2.so",
+    "/usr/sbin/qcatestcmd"
+  ],
+  "athtestcmd-dbg": [
+    "/usr/lib/.debug/libtlvcmdrsp2.so",
+    "/usr/lib/.debug/libtlvencoder2.so",
+    "/usr/lib/.debug/libtlvparser2.so",
+    "/usr/sbin/.debug/qcatestcmd"
+  ],
+  "athtestcmd-dev": []
+}

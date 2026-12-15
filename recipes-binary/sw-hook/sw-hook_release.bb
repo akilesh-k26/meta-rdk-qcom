@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "sw-hook "
-inherit prebuilt
 PACKAGES = "sw-hook-src sw-hook-dbg sw-hook-staticdev sw-hook-dev sw-hook-doc sw-hook-locale  sw-hook"
 PACKAGES_DYNAMIC = "^sw-hook-locale-.*"
 SRC_URI = ""

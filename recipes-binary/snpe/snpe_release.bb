@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "snpe "
-inherit prebuilt
 PACKAGES = "snpe-src snpe-dbg snpe-staticdev snpe-dev snpe-doc snpe-locale  snpe"
 PACKAGES_DYNAMIC = "^snpe-locale-.*"
 SRC_URI = ""

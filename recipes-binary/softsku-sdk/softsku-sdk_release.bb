@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "softsku-sdk "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "softsku-sdk-dbg softsku-sdk-staticdev softsku-sdk-dev softsku-sdk-doc softsku-sdk-locale softsku-sdk"
 PACKAGES_DYNAMIC = "^softsku-sdk-locale-.*"

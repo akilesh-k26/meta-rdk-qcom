@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "libwpa2 "
-inherit prebuilt
 PACKAGES = "libwpa2-src libwpa2-dbg libwpa2-staticdev libwpa2-dev libwpa2-doc libwpa2-locale  libwpa2"
 PACKAGES_DYNAMIC = "^libwpa2-locale-.*"
 SRC_URI = ""

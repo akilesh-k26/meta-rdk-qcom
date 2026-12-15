@@ -1,0 +1,9 @@
+{
+  "qca-cnssdiag": [
+    "/usr/sbin/cnss_diag"
+  ],
+  "qca-cnssdiag-dbg": [
+    "/usr/sbin/.debug/cnss_diag"
+  ],
+  "qca-cnssdiag-dev": []
+}

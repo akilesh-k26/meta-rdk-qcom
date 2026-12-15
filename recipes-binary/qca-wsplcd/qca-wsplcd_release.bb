@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-wsplcd "
-inherit prebuilt
 PACKAGES = "qca-wsplcd-src qca-wsplcd-dbg qca-wsplcd-staticdev qca-wsplcd-dev qca-wsplcd-doc qca-wsplcd-locale  qca-wsplcd"
 PACKAGES_DYNAMIC = "^qca-wsplcd-locale-.*"
 SRC_URI = ""

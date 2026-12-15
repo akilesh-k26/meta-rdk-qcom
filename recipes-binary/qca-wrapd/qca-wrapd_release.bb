@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-wrapd "
-inherit prebuilt
 PACKAGES = "qca-wrapd-src qca-wrapd-dbg qca-wrapd-staticdev qca-wrapd-dev qca-wrapd-doc qca-wrapd-locale  qca-wrapd"
 PACKAGES_DYNAMIC = "^qca-wrapd-locale-.*"
 SRC_URI = ""

@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "ath6kl-utils "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc libnl"
 PACKAGES = "ath6kl-utils-dbg ath6kl-utils-staticdev ath6kl-utils-dev ath6kl-utils-doc ath6kl-utils-locale ath6kl-utils"
 PACKAGES_DYNAMIC = "^ath6kl-utils-locale-.*"

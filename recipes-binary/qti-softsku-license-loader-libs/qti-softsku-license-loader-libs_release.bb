@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qti-softsku-license-loader-libs "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash glibc libcbor"
 PACKAGES = "qti-softsku-license-loader-libs-dbg qti-softsku-license-loader-libs-staticdev qti-softsku-license-loader-libs-dev qti-softsku-license-loader-libs-doc qti-softsku-license-loader-libs-locale qti-softsku-license-loader-libs"
 PACKAGES_DYNAMIC = "^qti-softsku-license-loader-libs-locale-.*"

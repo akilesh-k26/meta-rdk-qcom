@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-son-mem-debug "
-inherit prebuilt
 PACKAGES = "qca-son-mem-debug-src qca-son-mem-debug-dbg qca-son-mem-debug-staticdev qca-son-mem-debug-dev qca-son-mem-debug-doc qca-son-mem-debug-locale  qca-son-mem-debug"
 PACKAGES_DYNAMIC = "^qca-son-mem-debug-locale-.*"
 SRC_URI = ""

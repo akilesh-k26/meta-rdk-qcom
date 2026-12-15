@@ -1,0 +1,17 @@
+{
+  "common-headers-dbg": [],
+  "common-headers-dev": [
+    "/usr/include/common_headers/Makefile.am",
+    "/usr/include/common_headers/armasm.h",
+    "/usr/include/common_headers/comdef.h",
+    "/usr/include/common_headers/common_log.h",
+    "/usr/include/common_headers/configure.ac",
+    "/usr/include/common_headers/customer.h",
+    "/usr/include/common_headers/msm_ipc.h",
+    "/usr/include/common_headers/qsocket.h",
+    "/usr/include/common_headers/qsocket_ipcr.h",
+    "/usr/include/common_headers/rex.h",
+    "/usr/include/common_headers/stringl.h",
+    "/usr/include/common_headers/target.h"
+  ]
+}

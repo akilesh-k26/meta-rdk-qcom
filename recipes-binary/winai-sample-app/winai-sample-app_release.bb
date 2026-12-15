@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "winai-sample-app "
-inherit prebuilt
 PACKAGES = "winai-sample-app-src winai-sample-app-dbg winai-sample-app-staticdev winai-sample-app-dev winai-sample-app-doc winai-sample-app-locale  winai-sample-app"
 PACKAGES_DYNAMIC = "^winai-sample-app-locale-.*"
 SRC_URI = ""

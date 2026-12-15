@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qti-license-pfm "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash"
 PACKAGES = "qti-license-pfm-dbg qti-license-pfm-staticdev qti-license-pfm-dev qti-license-pfm-doc qti-license-pfm-locale qti-license-pfm"
 PACKAGES_DYNAMIC = "^qti-license-pfm-locale-.*"

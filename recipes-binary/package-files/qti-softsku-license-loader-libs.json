@@ -1,0 +1,16 @@
+{
+  "qti-softsku-license-loader-libs": [
+    "/etc/init.d/softsku",
+    "/lib/libsoftsku-loader.so",
+    "/usr/sbin/softsku-license_read",
+    "/usr/sbin/softsku_license-expiry",
+    "/usr/sbin/softsku_loader-app"
+  ],
+  "qti-softsku-license-loader-libs-dbg": [
+    "/usr/sbin/.debug/softsku-license_read",
+    "/usr/sbin/.debug/softsku_license-expiry"
+  ],
+  "qti-softsku-license-loader-libs-dev": [
+    "/usr/include/qti-softsku-license-loader-libs/softsku-loader.h"
+  ]
+}

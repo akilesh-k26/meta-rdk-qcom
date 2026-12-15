@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "omci "
-inherit prebuilt
 PACKAGES = "omci-src omci-dbg omci-staticdev omci-dev omci-doc omci-locale  omci"
 PACKAGES_DYNAMIC = "^omci-locale-.*"
 SRC_URI = ""

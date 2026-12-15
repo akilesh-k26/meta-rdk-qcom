@@ -1,0 +1,7 @@
+{
+  "qca-wifi-scripts": [
+    "/lib/functions.sh"
+  ],
+  "qca-wifi-scripts-dbg": [],
+  "qca-wifi-scripts-dev": []
+}

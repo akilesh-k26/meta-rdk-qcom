@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "libwifisoncfg "
-inherit prebuilt
 PACKAGES = "libwifisoncfg-src libwifisoncfg-dbg libwifisoncfg-staticdev libwifisoncfg-dev libwifisoncfg-doc libwifisoncfg-locale  libwifisoncfg"
 PACKAGES_DYNAMIC = "^libwifisoncfg-locale-.*"
 SRC_URI = ""

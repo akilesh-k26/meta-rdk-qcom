@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "omci-pon "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash glibc"
 PACKAGES = "omci-pon-dbg omci-pon-staticdev omci-pon-dev omci-pon-doc omci-pon-locale omci-pon"
 PACKAGES_DYNAMIC = "^omci-pon-locale-.*"

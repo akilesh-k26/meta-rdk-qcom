@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qti-provisioning "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "qti-provisioning-dbg qti-provisioning-staticdev qti-provisioning-dev qti-provisioning-doc qti-provisioning-locale qti-provisioning"
 PACKAGES_DYNAMIC = "^qti-provisioning-locale-.*"

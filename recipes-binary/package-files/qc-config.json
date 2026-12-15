@@ -1,0 +1,18 @@
+{
+  "qc-config": [
+    "/nvram/config.db",
+    "/usr/bin/qc-config",
+    "/usr/ccsp/config.db",
+    "/usr/lib/libqcconfig.so",
+    "/usr/lib/libqcconfig_utils.so"
+  ],
+  "qc-config-dbg": [
+    "/usr/bin/.debug/qc-config",
+    "/usr/lib/.debug/libqcconfig.so",
+    "/usr/lib/.debug/libqcconfig_utils.so"
+  ],
+  "qc-config-dev": [
+    "/usr/include/qcconfig.h",
+    "/usr/include/qcconfig_utils.h"
+  ]
+}

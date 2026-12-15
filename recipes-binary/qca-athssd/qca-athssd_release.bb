@@ -7,7 +7,6 @@ PR = "r1"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-athssd "
-inherit prebuilt
 PACKAGES = "qca-athssd-src qca-athssd-dbg qca-athssd-staticdev qca-athssd-dev qca-athssd-doc qca-athssd-locale  qca-athssd"
 PACKAGES_DYNAMIC = "^qca-athssd-locale-.*"
 SRC_URI = ""

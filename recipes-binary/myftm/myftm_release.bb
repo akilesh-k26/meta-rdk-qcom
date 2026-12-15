@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "myftm "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "ath6kl-utils bash glib-2.0 glibc libnl zlib"
 PACKAGES = "myftm-dbg myftm-staticdev myftm-dev myftm-doc myftm-locale myftm"
 PACKAGES_DYNAMIC = "^myftm-locale-.*"

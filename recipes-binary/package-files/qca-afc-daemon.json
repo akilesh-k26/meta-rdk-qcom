@@ -1,0 +1,20 @@
+{
+  "__directories__": {
+    "qca-afc-daemon": [
+      "/etc/afc-daemon"
+    ]
+  },
+  "qca-afc-daemon": [
+    "/etc/initscripts/qca-afc-daemon.service",
+    "/etc/qca-afc-daemon/qca-afc-daemon-ipq.conf",
+    "/etc/qca-afc-daemon/qca-afc-daemon.init",
+    "/etc/systemd/system/multi-user.target.wants/qca-afc-daemon.service",
+    "/etc/systemd/system/qca-afc-daemon.service",
+    "/lib/systemd/system-preset/98-qca-afc-daemon.preset",
+    "/usr/bin/qca-afc-daemon"
+  ],
+  "qca-afc-daemon-dbg": [
+    "/usr/bin/.debug/qca-afc-daemon"
+  ],
+  "qca-afc-daemon-dev": []
+}

@@ -1,0 +1,15 @@
+{
+  "ath6kl-utils": [
+    "/usr/lib/libtcmd.so",
+    "/usr/lib/libtestcmd6174.so",
+    "/usr/lib/libtlv1util.so",
+    "/usr/lib/libtlv2.so"
+  ],
+  "ath6kl-utils-dbg": [
+    "/usr/lib/.debug/libtcmd.so",
+    "/usr/lib/.debug/libtestcmd6174.so",
+    "/usr/lib/.debug/libtlv1util.so",
+    "/usr/lib/.debug/libtlv2.so"
+  ],
+  "ath6kl-utils-dev": []
+}

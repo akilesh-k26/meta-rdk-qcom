@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "ifli "
-inherit prebuilt
 PACKAGES = "ifli"
 PACKAGES_DYNAMIC = "^ifli-locale-.*"
 SRC_URI = ""

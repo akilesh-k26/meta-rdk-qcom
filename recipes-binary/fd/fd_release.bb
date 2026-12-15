@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "fd "
-inherit prebuilt
 PACKAGES = "fd-src fd-dbg fd-staticdev fd-dev fd-doc fd-locale  fd"
 PACKAGES_DYNAMIC = "^fd-locale-.*"
 SRC_URI = ""

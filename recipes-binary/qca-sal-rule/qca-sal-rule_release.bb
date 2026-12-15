@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-sal-rule "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc json-c libnl"
 PACKAGES = "qca-sal-rule-dbg qca-sal-rule-staticdev qca-sal-rule-dev qca-sal-rule-doc qca-sal-rule-locale qca-sal-rule kernel-module-qca-sal-rule"
 PACKAGES_DYNAMIC = "^qca-sal-rule-locale-.*"

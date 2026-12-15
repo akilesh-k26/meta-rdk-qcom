@@ -1,0 +1,7 @@
+{
+  "qca-sal-qos-test": [
+    "/etc/sal_qos/qos_conf.json"
+  ],
+  "qca-sal-qos-test-dbg": [],
+  "qca-sal-qos-test-dev": []
+}

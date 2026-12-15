@@ -1,0 +1,11 @@
+{
+  "qca-acfg": [
+    "/usr/lib/libacfg.so",
+    "/usr/sbin/acfg_tool"
+  ],
+  "qca-acfg-dbg": [
+    "/usr/lib/.debug/libacfg.so",
+    "/usr/sbin/.debug/acfg_tool"
+  ],
+  "qca-acfg-dev": []
+}

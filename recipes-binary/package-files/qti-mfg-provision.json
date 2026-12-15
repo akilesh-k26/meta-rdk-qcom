@@ -1,0 +1,9 @@
+{
+  "qti-mfg-provision": [
+    "/usr/lib/libprovision.so"
+  ],
+  "qti-mfg-provision-dbg": [
+    "/usr/lib/.debug/libprovision.so"
+  ],
+  "qti-mfg-provision-dev": []
+}

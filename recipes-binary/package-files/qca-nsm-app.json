@@ -1,0 +1,9 @@
+{
+  "qca-nsm-app": [
+    "/usr/bin/nsm-app"
+  ],
+  "qca-nsm-app-dbg": [
+    "/usr/bin/.debug/nsm-app"
+  ],
+  "qca-nsm-app-dev": []
+}

@@ -1,0 +1,16 @@
+{
+  "myftm": [
+    "/etc/initscripts/ftm.init",
+    "/etc/initscripts/qca-ftm.service",
+    "/etc/systemd/system/multi-user.target.wants/qca-ftm.service",
+    "/etc/systemd/system/qca-ftm.service",
+    "/lib/compress_vart.sh",
+    "/lib/firmware/ftm.conf",
+    "/lib/systemd/system-preset/98-myftm.preset",
+    "/usr/sbin/myftm"
+  ],
+  "myftm-dbg": [
+    "/usr/sbin/.debug/myftm"
+  ],
+  "myftm-dev": []
+}

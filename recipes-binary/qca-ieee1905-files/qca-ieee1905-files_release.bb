@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-ieee1905-files "
-inherit prebuilt
 PACKAGES = "qca-ieee1905-files-src qca-ieee1905-files-dbg qca-ieee1905-files-staticdev qca-ieee1905-files-dev qca-ieee1905-files-doc qca-ieee1905-files-locale  qca-ieee1905-files"
 PACKAGES_DYNAMIC = "^qca-ieee1905-files-locale-.*"
 SRC_URI = ""

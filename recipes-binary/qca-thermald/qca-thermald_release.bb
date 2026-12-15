@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-thermald "
-inherit prebuilt
 PACKAGES = "qca-thermald-src qca-thermald-dbg qca-thermald-staticdev qca-thermald-dev qca-thermald-doc qca-thermald-locale  qca-thermald"
 PACKAGES_DYNAMIC = "^qca-thermald-locale-.*"
 SRC_URI = ""

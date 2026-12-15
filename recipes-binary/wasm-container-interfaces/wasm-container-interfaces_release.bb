@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "wasm-container-interfaces "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc libcbor wasm-micro-runtime"
 PACKAGES = "wasm-container-interfaces wasm-container-interfaces-dbg"
 PACKAGES_DYNAMIC = "^wasm-container-interfaces-locale-.*"

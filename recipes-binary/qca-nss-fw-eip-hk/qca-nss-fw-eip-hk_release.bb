@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-nss-fw-eip-hk "
-inherit prebuilt
 PACKAGES = "qca-nss-fw-eip-hk-src qca-nss-fw-eip-hk-dbg qca-nss-fw-eip-hk-staticdev qca-nss-fw-eip-hk-dev qca-nss-fw-eip-hk-doc qca-nss-fw-eip-hk-locale  qca-nss-fw-eip-hk"
 PACKAGES_DYNAMIC = "^qca-nss-fw-eip-hk-locale-.*"
 SRC_URI = ""

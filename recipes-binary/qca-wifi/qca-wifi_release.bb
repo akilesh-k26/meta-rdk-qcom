@@ -7,7 +7,6 @@ PR = "r8"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-wifi "
-inherit prebuilt
 PACKAGES = "qca-wifi-src qca-wifi-dbg qca-wifi-staticdev qca-wifi-dev qca-wifi-doc qca-wifi-locale  qca-wifi kernel-module-wifi qca-wifi-tools"
 PACKAGES_DYNAMIC = "^qca-wifi-locale-.*"
 SRC_URI = ""

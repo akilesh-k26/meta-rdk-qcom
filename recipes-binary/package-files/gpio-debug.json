@@ -1,0 +1,14 @@
+{
+  "gpio-debug": [
+    "/usr/sbin/gpio-debug-ipq40xx.sh",
+    "/usr/sbin/gpio-debug-ipq5018.sh",
+    "/usr/sbin/gpio-debug-ipq5424.sh",
+    "/usr/sbin/gpio-debug-ipq6018.sh",
+    "/usr/sbin/gpio-debug-ipq806x.sh",
+    "/usr/sbin/gpio-debug-ipq807x.sh",
+    "/usr/sbin/gpio-debug-ipq9574.sh",
+    "/usr/sbin/gpio-dump.sh"
+  ],
+  "gpio-debug-dbg": [],
+  "gpio-debug-dev": []
+}

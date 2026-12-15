@@ -1,0 +1,11 @@
+{
+  "qca-udtool": [
+    "/usr/sbin/udtool",
+    "/usr/sbin/wifitool",
+    "/usr/sbin/wlanconfig"
+  ],
+  "qca-udtool-dbg": [
+    "/usr/sbin/.debug/udtool"
+  ],
+  "qca-udtool-dev": []
+}

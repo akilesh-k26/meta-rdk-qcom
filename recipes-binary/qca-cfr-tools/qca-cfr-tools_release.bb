@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-cfr-tools "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "qca-cfr-tools-dbg qca-cfr-tools-staticdev qca-cfr-tools-dev qca-cfr-tools-doc qca-cfr-tools-locale qca-cfr-tools"
 PACKAGES_DYNAMIC = "^qca-cfr-tools-locale-.*"

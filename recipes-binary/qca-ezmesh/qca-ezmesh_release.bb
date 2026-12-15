@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-ezmesh "
-inherit prebuilt
 PACKAGES = "qca-ezmesh-src qca-ezmesh-dbg qca-ezmesh-staticdev qca-ezmesh-dev qca-ezmesh-doc qca-ezmesh-locale  qca-ezmesh"
 PACKAGES_DYNAMIC = "^qca-ezmesh-locale-.*"
 SRC_URI = ""

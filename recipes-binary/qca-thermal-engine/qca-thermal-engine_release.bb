@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-thermal-engine "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash glibc libnl"
 PACKAGES = "qca-thermal-engine-dbg qca-thermal-engine-staticdev qca-thermal-engine-dev qca-thermal-engine-doc qca-thermal-engine-locale qca-thermal-engine"
 PACKAGES_DYNAMIC = "^qca-thermal-engine-locale-.*"

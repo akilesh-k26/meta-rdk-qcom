@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-sal-qos-test "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += ""
 PACKAGES = "qca-sal-qos-test-dbg qca-sal-qos-test-staticdev qca-sal-qos-test-dev qca-sal-qos-test-doc qca-sal-qos-test-locale qca-sal-qos-test kernel-module-qca-sal-qos-test"
 PACKAGES_DYNAMIC = "^qca-sal-qos-test-locale-.*"

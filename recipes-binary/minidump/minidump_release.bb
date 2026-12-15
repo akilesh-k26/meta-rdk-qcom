@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "minidump "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash glibc"
 PACKAGES = "minidump-dbg minidump-staticdev minidump-dev minidump-doc minidump-locale minidump"
 PACKAGES_DYNAMIC = "^minidump-locale-.*"

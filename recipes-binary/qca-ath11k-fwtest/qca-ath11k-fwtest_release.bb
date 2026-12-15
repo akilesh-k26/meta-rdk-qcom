@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-ath11k-fwtest "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc libnl"
 PACKAGES = "qca-ath11k-fwtest-dbg qca-ath11k-fwtest-staticdev qca-ath11k-fwtest-dev qca-ath11k-fwtest-doc qca-ath11k-fwtest-locale qca-ath11k-fwtest"
 PACKAGES_DYNAMIC = "^qca-ath11k-fwtest-locale-.*"

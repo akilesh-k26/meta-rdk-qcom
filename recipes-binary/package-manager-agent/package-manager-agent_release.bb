@@ -7,7 +7,8 @@ PR = "r1"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "package-manager-agent "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "curl gcc-runtime glibc json-c libgcc"
 PACKAGES = "package-manager-agent-dbg package-manager-agent-staticdev package-manager-agent-dev package-manager-agent-doc package-manager-agent-locale package-manager-agent"
 PACKAGES_DYNAMIC = "^package-manager-agent-locale-.*"

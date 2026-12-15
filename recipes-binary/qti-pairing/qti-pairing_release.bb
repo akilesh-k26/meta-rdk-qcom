@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qti-pairing "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "qti-pairing-dbg qti-pairing-staticdev qti-pairing-dev qti-pairing-doc qti-pairing-locale qti-pairing"
 PACKAGES_DYNAMIC = "^qti-pairing-locale-.*"

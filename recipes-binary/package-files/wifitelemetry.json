@@ -1,0 +1,16 @@
+{
+  "wifitelemetry": [
+    "/usr/lib/stats_lib.so",
+    "/usr/sbin/wifitelemetry"
+  ],
+  "wifitelemetry-dbg": [
+    "/usr/lib/.debug/stats_lib.so",
+    "/usr/sbin/.debug/wifitelemetry"
+  ],
+  "wifitelemetry-dev": [
+    "/usr/include/wifitelemetry/nl_wrapper.h",
+    "/usr/include/wifitelemetry/qca-vendor.h",
+    "/usr/include/wifitelemetry/stats_lib.h",
+    "/usr/include/wifitelemetry/wifitelemetry_ext.h"
+  ]
+}

@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-sal-qos "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "qca-sal-qos-dbg qca-sal-qos-staticdev qca-sal-qos-dev qca-sal-qos-doc qca-sal-qos-locale qca-sal-qos kernel-module-qca-nss-sal"
 PACKAGES_DYNAMIC = "^qca-sal-qos-locale-.*"

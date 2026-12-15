@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "trex-drv "
-inherit prebuilt
 PACKAGES = "trex-drv-src trex-drv-dbg trex-drv-staticdev trex-drv-dev trex-drv-doc trex-drv-locale  trex-drv"
 PACKAGES_DYNAMIC = "^trex-drv-locale-.*"
 SRC_URI = ""

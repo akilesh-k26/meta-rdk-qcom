@@ -7,7 +7,8 @@ PR = "r1"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "athtestcmd "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "ath6kl-utils glib-2.0 glibc libnl"
 PACKAGES = "athtestcmd-dbg athtestcmd-staticdev athtestcmd-dev athtestcmd-doc athtestcmd-locale athtestcmd"
 PACKAGES_DYNAMIC = "^athtestcmd-locale-.*"

@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-wifi-scripts "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash"
 PACKAGES = "qca-wifi-scripts-dbg qca-wifi-scripts-staticdev qca-wifi-scripts-dev qca-wifi-scripts-doc qca-wifi-scripts-locale qca-wifi-scripts"
 PACKAGES_DYNAMIC = "^qca-wifi-scripts-locale-.*"

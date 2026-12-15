@@ -7,7 +7,8 @@ PR = "r1"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-ftm "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "ath6kl-utils glibc libnl qca-diag"
 PACKAGES = "qca-ftm-dbg qca-ftm-staticdev qca-ftm-dev qca-ftm-doc qca-ftm-locale qca-ftm"
 PACKAGES_DYNAMIC = "^qca-ftm-locale-.*"

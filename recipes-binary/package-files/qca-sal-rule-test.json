@@ -1,0 +1,7 @@
+{
+  "qca-sal-rule-test": [
+    "/etc/sal_rule/spm_config_rules.json"
+  ],
+  "qca-sal-rule-test-dbg": [],
+  "qca-sal-rule-test-dev": []
+}

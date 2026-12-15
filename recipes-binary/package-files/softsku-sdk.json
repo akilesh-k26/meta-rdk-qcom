@@ -1,0 +1,11 @@
+{
+  "softsku-sdk": [
+    "/usr/lib/libsoftsku_sdk.so"
+  ],
+  "softsku-sdk-dbg": [
+    "/usr/lib/.debug/libsoftsku_sdk.so"
+  ],
+  "softsku-sdk-dev": [
+    "/usr/include/softsku_sdk.h"
+  ]
+}

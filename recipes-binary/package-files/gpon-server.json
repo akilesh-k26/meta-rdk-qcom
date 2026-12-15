@@ -1,0 +1,11 @@
+{
+  "gpon-server": [
+    "/bin/json_hal_server_gpon",
+    "/lib/libjson_hal_server_llgpon.so"
+  ],
+  "gpon-server-dbg": [
+    "/bin/.debug/json_hal_server_gpon",
+    "/lib/.debug/libjson_hal_server_llgpon.so"
+  ],
+  "gpon-server-dev": []
+}

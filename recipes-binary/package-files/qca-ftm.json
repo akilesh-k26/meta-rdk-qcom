@@ -1,0 +1,9 @@
+{
+  "qca-ftm": [
+    "/usr/sbin/ftm"
+  ],
+  "qca-ftm-dbg": [
+    "/usr/sbin/.debug/ftm"
+  ],
+  "qca-ftm-dev": []
+}

@@ -1,0 +1,7 @@
+{
+  "qca-wlanfw-upgrade": [
+    "/usr/bin/wlanfw-upgrade.sh"
+  ],
+  "qca-wlanfw-upgrade-dbg": [],
+  "qca-wlanfw-upgrade-dev": []
+}

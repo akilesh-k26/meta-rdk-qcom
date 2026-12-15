@@ -1,0 +1,11 @@
+{
+  "qca-sal-qos": [
+    "/usr/lib/libsalqos.so"
+  ],
+  "qca-sal-qos-dbg": [
+    "/usr/lib/.debug/libsalqos.so"
+  ],
+  "qca-sal-qos-dev": [
+    "/usr/include/libsalqos/sal_qos.h"
+  ]
+}

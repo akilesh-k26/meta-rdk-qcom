@@ -1,0 +1,14 @@
+{
+  "__directories__": {
+    "qca-athdiag": [
+      "/usr/lib"
+    ]
+  },
+  "qca-athdiag": [
+    "/usr/sbin/athdiag"
+  ],
+  "qca-athdiag-dbg": [
+    "/usr/sbin/.debug/athdiag"
+  ],
+  "qca-athdiag-dev": []
+}

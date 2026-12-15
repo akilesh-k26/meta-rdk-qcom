@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-wlanfw-upgrade "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash"
 PACKAGES = "qca-wlanfw-upgrade-dbg qca-wlanfw-upgrade-staticdev qca-wlanfw-upgrade-dev qca-wlanfw-upgrade-doc qca-wlanfw-upgrade-locale qca-wlanfw-upgrade"
 PACKAGES_DYNAMIC = "^qca-wlanfw-upgrade-locale-.*"

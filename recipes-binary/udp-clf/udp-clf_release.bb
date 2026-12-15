@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "udp-clf "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash glibc qca-sal-rule"
 PACKAGES = "udp-clf-dbg udp-clf-staticdev udp-clf-dev udp-clf-doc udp-clf-locale udp-clf"
 PACKAGES_DYNAMIC = "^udp-clf-locale-.*"

@@ -1,0 +1,9 @@
+{
+  "qca-location": [
+    "/usr/lib/liblocation.so"
+  ],
+  "qca-location-dbg": [
+    "/usr/lib/.debug/liblocation.so"
+  ],
+  "qca-location-dev": []
+}

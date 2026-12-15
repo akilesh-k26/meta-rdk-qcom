@@ -1,0 +1,14 @@
+{
+  "qca-thermal-engine": [
+    "/etc/config/thermal-engine",
+    "/lib/systemd/system-preset/98-qca-thermal-engine.preset",
+    "/lib/systemd/system/multi-user.target.wants/thermal-engine.service",
+    "/lib/systemd/system/thermal-engine.service",
+    "/usr/sbin/thermal-engine",
+    "/usr/sbin/thermal-engine.sh"
+  ],
+  "qca-thermal-engine-dbg": [
+    "/usr/sbin/.debug/thermal-engine"
+  ],
+  "qca-thermal-engine-dev": []
+}

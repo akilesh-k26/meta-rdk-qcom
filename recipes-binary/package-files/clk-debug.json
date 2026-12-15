@@ -1,0 +1,13 @@
+{
+  "clk-debug": [
+    "/usr/sbin/clk-debug-ipq5018.sh",
+    "/usr/sbin/clk-debug-ipq5332.sh",
+    "/usr/sbin/clk-debug-ipq5424.sh",
+    "/usr/sbin/clk-debug-ipq6018.sh",
+    "/usr/sbin/clk-debug-ipq807x.sh",
+    "/usr/sbin/clk-debug-ipq9574.sh",
+    "/usr/sbin/clk-dump.sh"
+  ],
+  "clk-debug-dbg": [],
+  "clk-debug-dev": []
+}

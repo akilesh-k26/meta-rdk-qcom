@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "clk-debug "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += ""
 PACKAGES = "clk-debug-dbg clk-debug-staticdev clk-debug-dev clk-debug-doc clk-debug-locale clk-debug"
 PACKAGES_DYNAMIC = "^clk-debug-locale-.*"

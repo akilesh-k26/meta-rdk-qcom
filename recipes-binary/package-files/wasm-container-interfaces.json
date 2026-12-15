@@ -1,0 +1,9 @@
+{
+  "wasm-container-interfaces": [
+    "/usr/lib/liblicense_verification.so",
+    "/usr/lib/license_verification.wasm"
+  ],
+  "wasm-container-interfaces-dbg": [
+    "/usr/lib/.debug/liblicense_verification.so"
+  ]
+}

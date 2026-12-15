@@ -1,0 +1,51 @@
+{
+  "qca-diag": [
+    "/lib/systemd/system-preset/98-qca-diag.preset",
+    "/lib/systemd/system/qdss_setup.service",
+    "/usr/bin/qdss_setup.sh",
+    "/usr/lib/libdiag.so",
+    "/usr/lib/libdiag.so.1",
+    "/usr/sbin/PktRspTest",
+    "/usr/sbin/debug-diag",
+    "/usr/sbin/diag_callback_sample",
+    "/usr/sbin/diag_dci_sample",
+    "/usr/sbin/diag_flash_logger",
+    "/usr/sbin/diag_klog",
+    "/usr/sbin/diag_mdlog",
+    "/usr/sbin/diag_socket_app",
+    "/usr/sbin/diag_socket_log",
+    "/usr/sbin/diag_uart_log",
+    "/usr/sbin/test_diag"
+  ],
+  "qca-diag-dbg": [
+    "/usr/lib/.debug/libdiag.so",
+    "/usr/sbin/.debug/PktRspTest",
+    "/usr/sbin/.debug/debug-diag",
+    "/usr/sbin/.debug/diag_callback_sample",
+    "/usr/sbin/.debug/diag_dci_sample",
+    "/usr/sbin/.debug/diag_flash_logger",
+    "/usr/sbin/.debug/diag_klog",
+    "/usr/sbin/.debug/diag_socket_app",
+    "/usr/sbin/.debug/diag_uart_log",
+    "/usr/sbin/.debug/test_diag"
+  ],
+  "qca-diag-dev": [
+    "/usr/include/qca-diag/diag.h",
+    "/usr/include/qca-diag/diag_lsm.h",
+    "/usr/include/qca-diag/diag_lsm_dci.h",
+    "/usr/include/qca-diag/diagcmd.h",
+    "/usr/include/qca-diag/diagi.h",
+    "/usr/include/qca-diag/diaglogi.h",
+    "/usr/include/qca-diag/diagpkt.h",
+    "/usr/include/qca-diag/event.h",
+    "/usr/include/qca-diag/event_defs.h",
+    "/usr/include/qca-diag/log.h",
+    "/usr/include/qca-diag/log_codes.h",
+    "/usr/include/qca-diag/msg.h",
+    "/usr/include/qca-diag/msg_arrays_i.h",
+    "/usr/include/qca-diag/msg_pkt_defs.h",
+    "/usr/include/qca-diag/msg_qsr.h",
+    "/usr/include/qca-diag/msgcfg.h",
+    "/usr/include/qca-diag/msgtgt.h"
+  ]
+}

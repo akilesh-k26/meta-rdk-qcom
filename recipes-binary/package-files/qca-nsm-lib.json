@@ -1,0 +1,11 @@
+{
+  "qca-nsm-lib": [
+    "/usr/lib/libnsm.so"
+  ],
+  "qca-nsm-lib-dbg": [
+    "/usr/lib/.debug/libnsm.so"
+  ],
+  "qca-nsm-lib-dev": [
+    "/usr/include/libnsm/sal_nsm.h"
+  ]
+}

@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "wasm-container-apis "
-inherit prebuilt
 PACKAGES = "wasm-container-apis wasm-container-apis-dbg wasm-container-apis-dev wasm-container-apis-staticdev"
 PACKAGES_DYNAMIC = "^wasm-container-apis-locale-.*"
 SRC_URI = ""

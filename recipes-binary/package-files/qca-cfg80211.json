@@ -1,0 +1,11 @@
+{
+  "qca-cfg80211": [
+    "/usr/lib/libqca_nl80211_wrapper.so"
+  ],
+  "qca-cfg80211-dbg": [
+    "/usr/lib/.debug/libqca_nl80211_wrapper.so"
+  ],
+  "qca-cfg80211-dev": [
+    "/usr/include/qca-vendor.h"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "qti-pairing": [
+    "/usr/sbin/pairing_client_app"
+  ],
+  "qti-pairing-dbg": [],
+  "qti-pairing-dev": []
+}

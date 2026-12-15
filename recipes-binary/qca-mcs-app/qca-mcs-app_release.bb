@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-mcs-app "
-inherit prebuilt
 PACKAGES = "qca-mcs-app-src qca-mcs-app-dbg qca-mcs-app-staticdev qca-mcs-app-dev qca-mcs-app-doc qca-mcs-app-locale  qca-mcs-app"
 PACKAGES_DYNAMIC = "^qca-mcs-app-locale-.*"
 SRC_URI = ""

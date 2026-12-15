@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-hyd "
-inherit prebuilt
 PACKAGES = "qca-hyd-src qca-hyd-dbg qca-hyd-staticdev qca-hyd-dev qca-hyd-doc qca-hyd-locale  qca-hyd"
 PACKAGES_DYNAMIC = "^qca-hyd-locale-.*"
 SRC_URI = ""

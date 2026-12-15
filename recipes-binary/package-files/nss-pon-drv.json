@@ -1,0 +1,129 @@
+{
+  "kernel-module-pon-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon.ko"
+  ],
+  "kernel-module-pon-dsgem-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_dsgem.ko"
+  ],
+  "kernel-module-pon-ifomci-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_ifomci.ko"
+  ],
+  "kernel-module-pon-iftrap-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_iftrap.ko"
+  ],
+  "kernel-module-pon-os-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_os.ko"
+  ],
+  "kernel-module-pon-otag-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_otag.ko"
+  ],
+  "kernel-module-pon-poll-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_poll.ko"
+  ],
+  "kernel-module-pon-ptp-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_ptp.ko"
+  ],
+  "kernel-module-pon-recorder-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_recorder.ko"
+  ],
+  "kernel-module-pon-sniffer-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_sniffer.ko"
+  ],
+  "kernel-module-pon-sw-pmhd-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_sw_pmhd.ko"
+  ],
+  "kernel-module-pon-syscall-6.6.147+yocto": [
+    "/lib/modules/6.6.147+yocto/pon_syscall.ko"
+  ],
+  "nss-pon-drv": [
+    "/etc/omci/dump-cal-file.sh",
+    "/etc/omci/load-laser-driver-cal.sh",
+    "/etc/omci/mount-poncal-part.sh",
+    "/etc/omci/pon.sh",
+    "/etc/omci/pon_default.sh",
+    "/etc/omci/pon_event.sh",
+    "/etc/omci/pon_io.sh",
+    "/etc/omci/pon_reset.sh",
+    "/etc/omci/vhcmd/vh/gpm_rx_reg_block_header.vh",
+    "/etc/omci/vhcmd/vh/gpm_tm_reg_block_header.vh",
+    "/etc/omci/vhcmd/vh/ngm_rx_reg_block_header.vh",
+    "/etc/omci/vhcmd/vh/ngm_tm_reg_block_header.vh",
+    "/etc/omci/vhcmd/vh/tcfctl_reg_block_header.vh",
+    "/etc/omci/vhcmd/vh/tod_reg_block_header.vh",
+    "/etc/omci/vhcmd/vh/tpn_reg_block_header.vh",
+    "/etc/omci/vhcmd/vh/vh_rumi51b.sh",
+    "/etc/omci/vhcmd/vhcmd",
+    "/etc/omci/vhcmd/vhcmd.cli",
+    "/etc/omci/vhcmd/vhcmd.help",
+    "/usr/bin/create_laser_driver_calibration_binary"
+  ],
+  "nss-pon-drv-dbg": [
+    "/etc/omci/vhcmd/.debug/vhcmd",
+    "/lib/modules/6.6.147+yocto/.debug/pon.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_dsgem.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_ifomci.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_iftrap.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_os.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_otag.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_poll.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_ptp.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_recorder.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_sniffer.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_sw_pmhd.ko",
+    "/lib/modules/6.6.147+yocto/.debug/pon_syscall.ko",
+    "/usr/bin/.debug/create_laser_driver_calibration_binary"
+  ],
+  "nss-pon-drv-dev": [
+    "/usr/include/aes_cmac.h",
+    "/usr/include/clitree.h",
+    "/usr/include/dl_list.h",
+    "/usr/include/list.h",
+    "/usr/include/omcimsg.h",
+    "/usr/include/pon.h",
+    "/usr/include/pon_cfg_gpon.h",
+    "/usr/include/pon_cfg_misc.h",
+    "/usr/include/pon_cfg_msg.h",
+    "/usr/include/pon_cfg_pmhd.h",
+    "/usr/include/pon_cfg_tod.h",
+    "/usr/include/pon_cfg_xgpon.h",
+    "/usr/include/pon_cfm.h",
+    "/usr/include/pon_const.h",
+    "/usr/include/pon_dsgem.h",
+    "/usr/include/pon_gpon.h",
+    "/usr/include/pon_gpon_ploam.h",
+    "/usr/include/pon_ifomci.h",
+    "/usr/include/pon_iftrap.h",
+    "/usr/include/pon_intr.h",
+    "/usr/include/pon_io.h",
+    "/usr/include/pon_lib.h",
+    "/usr/include/pon_msg.h",
+    "/usr/include/pon_os.h",
+    "/usr/include/pon_otag.h",
+    "/usr/include/pon_pktparse.h",
+    "/usr/include/pon_pmhd.h",
+    "/usr/include/pon_pmhd_gpon.h",
+    "/usr/include/pon_pmhd_tcf.h",
+    "/usr/include/pon_pmhd_xgpon.h",
+    "/usr/include/pon_poll.h",
+    "/usr/include/pon_prbs.h",
+    "/usr/include/pon_recorder.h",
+    "/usr/include/pon_reg.h",
+    "/usr/include/pon_sniffer_parser.h",
+    "/usr/include/pon_so.h",
+    "/usr/include/pon_sw_meter.h",
+    "/usr/include/pon_sw_pmhd.h",
+    "/usr/include/pon_sw_rule.h",
+    "/usr/include/pon_syscall.h",
+    "/usr/include/pon_tcf.h",
+    "/usr/include/pon_tod.h",
+    "/usr/include/pon_xgpon.h",
+    "/usr/include/pon_xgpon_ploam.h",
+    "/usr/include/revision.h",
+    "/usr/include/token_bucket.h",
+    "/usr/include/vh.h"
+  ],
+  "nss-pon-drv-staticdev": [
+    "/usr/lib/editline.a",
+    "/usr/lib/pon_lib.a"
+  ]
+}

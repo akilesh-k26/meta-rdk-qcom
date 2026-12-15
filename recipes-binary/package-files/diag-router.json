@@ -1,0 +1,10 @@
+{
+  "diag-router": [
+    "/etc/init.d/diag-router",
+    "/usr/sbin/diag-router"
+  ],
+  "diag-router-dbg": [
+    "/usr/sbin/.debug/diag-router"
+  ],
+  "diag-router-dev": []
+}

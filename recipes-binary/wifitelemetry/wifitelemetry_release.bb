@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "wifitelemetry "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc libbsd libnl"
 PACKAGES = "wifitelemetry-dbg wifitelemetry-staticdev wifitelemetry-dev wifitelemetry-doc wifitelemetry-locale wifitelemetry"
 PACKAGES_DYNAMIC = "^wifitelemetry-locale-.*"

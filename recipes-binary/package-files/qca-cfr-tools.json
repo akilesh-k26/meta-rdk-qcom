@@ -1,0 +1,9 @@
+{
+  "qca-cfr-tools": [
+    "/usr/sbin/cfr_test_app"
+  ],
+  "qca-cfr-tools-dbg": [
+    "/usr/sbin/.debug/cfr_test_app"
+  ],
+  "qca-cfr-tools-dev": []
+}

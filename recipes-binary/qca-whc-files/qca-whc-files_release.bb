@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-whc-files "
-inherit prebuilt
 PACKAGES = "qca-whc-files-src qca-whc-files-dbg qca-whc-files-staticdev qca-whc-files-dev qca-whc-files-doc qca-whc-files-locale  qca-whc-files"
 PACKAGES_DYNAMIC = "^qca-whc-files-locale-.*"
 SRC_URI = ""

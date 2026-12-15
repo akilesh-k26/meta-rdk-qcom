@@ -1,0 +1,12 @@
+{
+  "package-manager-agent": [
+    "/etc/package-manager-agent/package-manager.conf",
+    "/lib/systemd/system-preset/98-package-manager-agent.preset",
+    "/lib/systemd/system/package_manager_agent.service",
+    "/usr/bin/package_manager_agent"
+  ],
+  "package-manager-agent-dbg": [
+    "/usr/bin/.debug/package_manager_agent"
+  ],
+  "package-manager-agent-dev": []
+}

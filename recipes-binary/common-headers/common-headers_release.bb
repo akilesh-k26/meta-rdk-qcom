@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "common-headers "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += ""
 PACKAGES = "common-headers-dbg common-headers-staticdev common-headers-dev common-headers-doc common-headers-locale common-headers"
 PACKAGES_DYNAMIC = "^common-headers-locale-.*"

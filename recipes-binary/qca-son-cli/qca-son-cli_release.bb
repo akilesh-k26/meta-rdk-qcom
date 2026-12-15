@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-son-cli "
-inherit prebuilt
 PACKAGES = "qca-son-cli-src qca-son-cli-dbg qca-son-cli-staticdev qca-son-cli-dev qca-son-cli-doc qca-son-cli-locale  qca-son-cli"
 PACKAGES_DYNAMIC = "^qca-son-cli-locale-.*"
 SRC_URI = ""

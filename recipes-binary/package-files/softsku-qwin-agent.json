@@ -1,0 +1,15 @@
+{
+  "softsku-qwin-agent": [
+    "/etc/softsku-qwin-agent/softsku_feature_list.conf",
+    "/etc/softsku-qwin-agent/softsku_qwin_agent.conf",
+    "/lib/systemd/system-preset/98-softsku-qwin-agent.preset",
+    "/lib/systemd/system/softsku_qwin_agent.service",
+    "/usr/bin/softsku_get_feature_list.sh",
+    "/usr/bin/softsku_qwin_agent",
+    "/usr/bin/softsku_qwin_agent_wrapper.sh"
+  ],
+  "softsku-qwin-agent-dbg": [
+    "/usr/bin/.debug/softsku_qwin_agent"
+  ],
+  "softsku-qwin-agent-dev": []
+}

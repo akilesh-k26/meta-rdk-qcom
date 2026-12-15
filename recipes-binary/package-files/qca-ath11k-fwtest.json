@@ -1,0 +1,9 @@
+{
+  "qca-ath11k-fwtest": [
+    "/usr/sbin/ath11k-fwtest"
+  ],
+  "qca-ath11k-fwtest-dbg": [
+    "/usr/sbin/.debug/ath11k-fwtest"
+  ],
+  "qca-ath11k-fwtest-dev": []
+}

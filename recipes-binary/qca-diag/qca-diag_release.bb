@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-diag "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash common-headers glibc"
 PACKAGES = "qca-diag-dbg qca-diag-staticdev qca-diag-dev qca-diag-doc qca-diag-locale qca-diag"
 PACKAGES_DYNAMIC = "^qca-diag-locale-.*"

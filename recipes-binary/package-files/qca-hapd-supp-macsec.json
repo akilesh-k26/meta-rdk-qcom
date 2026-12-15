@@ -1,0 +1,15 @@
+{
+  "qca-hapd-supp-macsec": [
+    "/etc/802.1x/8021x_action.sh",
+    "/etc/802.1x/dhcp_wan_renew.sh",
+    "/etc/802.1x/wpa-wired-reference.conf",
+    "/usr/sbin/8021x-client",
+    "/usr/sbin/hostapd-macsec",
+    "/usr/sbin/wpa_supplicant-macsec",
+    "/usr/sbin/wpad-macsec"
+  ],
+  "qca-hapd-supp-macsec-dbg": [
+    "/usr/sbin/.debug/wpad-macsec"
+  ],
+  "qca-hapd-supp-macsec-dev": []
+}

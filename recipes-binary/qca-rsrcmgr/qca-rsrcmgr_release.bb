@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-rsrcmgr "
-inherit prebuilt
 PACKAGES = "qca-rsrcmgr-src qca-rsrcmgr-dbg qca-rsrcmgr-staticdev qca-rsrcmgr-dev qca-rsrcmgr-doc qca-rsrcmgr-locale  qca-rsrcmgr"
 PACKAGES_DYNAMIC = "^qca-rsrcmgr-locale-.*"
 SRC_URI = ""

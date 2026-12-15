@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-cnssdiag "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "common-headers glibc libnl qca-diag"
 PACKAGES = "qca-cnssdiag-dbg qca-cnssdiag-staticdev qca-cnssdiag-dev qca-cnssdiag-doc qca-cnssdiag-locale qca-cnssdiag"
 PACKAGES_DYNAMIC = "^qca-cnssdiag-locale-.*"

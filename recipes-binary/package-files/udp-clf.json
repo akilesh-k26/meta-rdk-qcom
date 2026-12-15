@@ -1,0 +1,12 @@
+{
+  "udp-clf": [
+    "/lib/systemd/system-preset/98-udp-clf.preset",
+    "/lib/systemd/system/udp-clf.service",
+    "/usr/bin/udp-clf",
+    "/usr/sbin/udp-clf"
+  ],
+  "udp-clf-dbg": [
+    "/usr/sbin/.debug/udp-clf"
+  ],
+  "udp-clf-dev": []
+}

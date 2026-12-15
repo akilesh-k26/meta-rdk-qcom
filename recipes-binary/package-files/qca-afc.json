@@ -1,0 +1,17 @@
+{
+  "qca-afc": [
+    "/etc/afc/afc-ipq.conf",
+    "/etc/afc/afc.init",
+    "/etc/initscripts/qca-afc.service",
+    "/etc/systemd/system/multi-user.target.wants/qca-afc.service",
+    "/etc/systemd/system/qca-afc.service",
+    "/lib/systemd/system-preset/98-qca-afc.preset",
+    "/usr/bin/afc"
+  ],
+  "qca-afc-dbg": [
+    "/usr/bin/.debug/afc"
+  ],
+  "qca-afc-dev": [
+    "/usr/include/location.hpp"
+  ]
+}

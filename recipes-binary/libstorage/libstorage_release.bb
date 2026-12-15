@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "libstorage "
-inherit prebuilt
 PACKAGES = "libstorage-src libstorage-dbg libstorage-staticdev libstorage-dev libstorage-doc libstorage-locale  libstorage"
 PACKAGES_DYNAMIC = "^libstorage-locale-.*"
 SRC_URI = ""

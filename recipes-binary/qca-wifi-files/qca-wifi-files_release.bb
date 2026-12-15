@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-wifi-files "
-inherit prebuilt
 PACKAGES = "qca-wifi-files-src qca-wifi-files-dbg qca-wifi-files-staticdev qca-wifi-files-dev qca-wifi-files-doc qca-wifi-files-locale  qca-wifi-files"
 PACKAGES_DYNAMIC = "^qca-wifi-files-locale-.*"
 SRC_URI = ""

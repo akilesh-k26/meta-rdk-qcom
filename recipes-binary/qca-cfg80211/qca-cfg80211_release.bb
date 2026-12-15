@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-cfg80211 "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "qca-cfg80211-dbg qca-cfg80211-staticdev qca-cfg80211-dev qca-cfg80211-doc qca-cfg80211-locale qca-cfg80211"
 PACKAGES_DYNAMIC = "^qca-cfg80211-locale-.*"

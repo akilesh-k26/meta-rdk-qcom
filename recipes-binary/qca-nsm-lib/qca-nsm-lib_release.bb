@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-nsm-lib "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc libnl"
 PACKAGES = "qca-nsm-lib-dbg qca-nsm-lib-staticdev qca-nsm-lib-dev qca-nsm-lib-doc qca-nsm-lib-locale qca-nsm-lib kernel-module-qca-nsm-lib"
 PACKAGES_DYNAMIC = "^qca-nsm-lib-locale-.*"

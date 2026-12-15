@@ -1,0 +1,32 @@
+{
+  "qca-hapd-supp": [
+    "/lib/wifi/wps-hotplug.sh",
+    "/lib/wifi/wps-reset-hotplug.sh",
+    "/usr/sbin/hostapd",
+    "/usr/sbin/hostapd_cli",
+    "/usr/sbin/wpa_cli",
+    "/usr/sbin/wpa_supplicant",
+    "/usr/sbin/wpad"
+  ],
+  "qca-hapd-supp-dbg": [
+    "/usr/sbin/.debug/hostapd_cli",
+    "/usr/sbin/.debug/wpa_cli",
+    "/usr/sbin/.debug/wpad"
+  ],
+  "qca-hapd-supp-dev": [
+    "/usr/include/ieee802_11_defs.h",
+    "/usr/include/linux_ioctl.h",
+    "/usr/include/linux_wext.h",
+    "/usr/include/netlink.h",
+    "/usr/include/priv_netlink.h",
+    "/usr/include/wpa_ctrl.h",
+    "/usr/include/wpa_debug.h",
+    "/usr/include/wpabuf.h",
+    "/usr/lib/common.o",
+    "/usr/lib/eloop.o",
+    "/usr/lib/netlink.o",
+    "/usr/lib/os_unix.o",
+    "/usr/lib/wpa_ctrl.o",
+    "/usr/lib/wpa_debug.o"
+  ]
+}

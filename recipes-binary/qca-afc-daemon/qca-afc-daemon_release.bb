@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-afc-daemon "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash curl gcc-runtime glibc json-c libgcc libnl qca-cfg80211 qca-location"
 PACKAGES = "qca-afc-daemon-dbg qca-afc-daemon-staticdev qca-afc-daemon-dev qca-afc-daemon-doc qca-afc-daemon-locale qca-afc-daemon"
 PACKAGES_DYNAMIC = "^qca-afc-daemon-locale-.*"

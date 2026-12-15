@@ -1,0 +1,7 @@
+{
+  "qti-encrypt": [
+    "/usr/sbin/encrypt_client_app"
+  ],
+  "qti-encrypt-dbg": [],
+  "qti-encrypt-dev": []
+}

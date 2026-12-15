@@ -7,7 +7,6 @@ PR = "r2"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-cnss-daemon "
-inherit prebuilt
 PACKAGES = "qca-cnss-daemon-src qca-cnss-daemon-dbg qca-cnss-daemon-staticdev qca-cnss-daemon-dev qca-cnss-daemon-doc qca-cnss-daemon-locale  qca-cnss-daemon"
 PACKAGES_DYNAMIC = "^qca-cnss-daemon-locale-.*"
 SRC_URI = ""

@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "em-ext-ctrl "
-inherit prebuilt
 PACKAGES = "em-ext-ctrl-src em-ext-ctrl-dbg em-ext-ctrl-staticdev em-ext-ctrl-dev em-ext-ctrl-doc em-ext-ctrl-locale  em-ext-ctrl"
 PACKAGES_DYNAMIC = "^em-ext-ctrl-locale-.*"
 SRC_URI = ""

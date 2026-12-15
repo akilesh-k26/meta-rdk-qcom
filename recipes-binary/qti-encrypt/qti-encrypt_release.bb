@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qti-encrypt "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "qti-encrypt-dbg qti-encrypt-staticdev qti-encrypt-dev qti-encrypt-doc qti-encrypt-locale qti-encrypt"
 PACKAGES_DYNAMIC = "^qti-encrypt-locale-.*"

@@ -1,0 +1,7 @@
+{
+  "qti-provisioning": [
+    "/usr/sbin/provisioning_test_app"
+  ],
+  "qti-provisioning-dbg": [],
+  "qti-provisioning-dev": []
+}

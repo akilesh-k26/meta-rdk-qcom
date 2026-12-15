@@ -1,0 +1,11 @@
+{
+  "qca-sal-rule": [
+    "/usr/lib/libsalrule.so"
+  ],
+  "qca-sal-rule-dbg": [
+    "/usr/lib/.debug/libsalrule.so"
+  ],
+  "qca-sal-rule-dev": [
+    "/usr/include/libsalrule/sal_rule.h"
+  ]
+}

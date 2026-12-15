@@ -1,0 +1,15 @@
+{
+  "minidump": [
+    "/etc/config/minidump",
+    "/etc/hotplug.d/minidump/00-minidump",
+    "/etc/hotplug.d/minidump2mem/00-minidump2mem",
+    "/etc/init.d/dump2emmc",
+    "/etc/init.d/minidump2nvmem",
+    "/etc/udev/rules.d/99-minidump.rules",
+    "/usr/sbin/minidump"
+  ],
+  "minidump-dbg": [
+    "/usr/sbin/.debug/minidump"
+  ],
+  "minidump-dev": []
+}

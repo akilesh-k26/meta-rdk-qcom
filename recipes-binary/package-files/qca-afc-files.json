@@ -1,0 +1,21 @@
+{
+  "qca-afc-files": [
+    "/etc/afc/location-ipq_enc.conf",
+    "/etc/initscripts/qca-afc-pairing.service",
+    "/etc/initscripts/qca-afc-provisioning.service",
+    "/etc/pairing/device_config.json",
+    "/etc/pairing/device_config_enc.json",
+    "/etc/pairing/pairing.init",
+    "/etc/pairing/pairing_config.json",
+    "/etc/pairing/provision.init",
+    "/etc/pairing/provision_config.json",
+    "/etc/pairing/token",
+    "/etc/systemd/system/multi-user.target.wants/qca-afc-pairing.service",
+    "/etc/systemd/system/multi-user.target.wants/qca-afc-provisioning.service",
+    "/etc/systemd/system/qca-afc-pairing.service",
+    "/etc/systemd/system/qca-afc-provisioning.service",
+    "/lib/systemd/system-preset/98-qca-afc-files.preset"
+  ],
+  "qca-afc-files-dbg": [],
+  "qca-afc-files-dev": []
+}

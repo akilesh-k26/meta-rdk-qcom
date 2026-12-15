@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-sal-rule-test "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += ""
 PACKAGES = "qca-sal-rule-test-dbg qca-sal-rule-test-staticdev qca-sal-rule-test-dev qca-sal-rule-test-doc qca-sal-rule-test-locale qca-sal-rule-test kernel-module-qca-sal-rule-test"
 PACKAGES_DYNAMIC = "^qca-sal-rule-test-locale-.*"

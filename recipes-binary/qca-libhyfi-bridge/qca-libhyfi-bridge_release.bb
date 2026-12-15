@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-libhyfi-bridge "
-inherit prebuilt
 PACKAGES = "qca-libhyfi-bridge-src qca-libhyfi-bridge-dbg qca-libhyfi-bridge-staticdev qca-libhyfi-bridge-dev qca-libhyfi-bridge-doc qca-libhyfi-bridge-locale  qca-libhyfi-bridge"
 PACKAGES_DYNAMIC = "^qca-libhyfi-bridge-locale-.*"
 SRC_URI = ""

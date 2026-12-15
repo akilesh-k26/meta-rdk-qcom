@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "diag-router "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash common-headers glibc qca-qmi-framework"
 PACKAGES = "diag-router-dbg diag-router-staticdev diag-router-dev diag-router-doc diag-router-locale diag-router"
 PACKAGES_DYNAMIC = "^diag-router-locale-.*"

@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qti-wifi-location "
-inherit prebuilt
 PACKAGES = "qti-wifi-location-src qti-wifi-location-dbg qti-wifi-location-staticdev qti-wifi-location-dev qti-wifi-location-doc qti-wifi-location-locale  qti-wifi-location"
 PACKAGES_DYNAMIC = "^qti-wifi-location-locale-.*"
 SRC_URI = ""

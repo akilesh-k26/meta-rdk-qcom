@@ -7,7 +7,6 @@ PR = "r1"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "ad-lib "
-inherit prebuilt
 PACKAGES = "ad-lib-src ad-lib-dbg ad-lib-staticdev ad-lib-dev ad-lib-doc ad-lib-locale  ad-lib"
 PACKAGES_DYNAMIC = "^ad-lib-locale-.*"
 SRC_URI = ""

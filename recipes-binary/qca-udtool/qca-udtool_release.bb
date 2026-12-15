@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-udtool "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc libnl"
 PACKAGES = "qca-udtool-dbg qca-udtool-staticdev qca-udtool-dev qca-udtool-doc qca-udtool-locale qca-udtool"
 PACKAGES_DYNAMIC = "^qca-udtool-locale-.*"

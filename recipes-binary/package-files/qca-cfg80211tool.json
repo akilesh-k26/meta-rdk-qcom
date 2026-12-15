@@ -1,0 +1,18 @@
+{
+  "__directories__": {
+    "qca-cfg80211tool-dev": [
+      "/usr/include"
+    ]
+  },
+  "qca-cfg80211tool": [
+    "/lib/wifi/qcacommands_ol_radio.xml",
+    "/lib/wifi/qcacommands_vap.xml",
+    "/usr/sbin/cfg80211tool",
+    "/usr/sbin/cfg80211tool.1",
+    "/usr/sbin/mlo_bypass_mgr.sh"
+  ],
+  "qca-cfg80211tool-dbg": [
+    "/usr/sbin/.debug/cfg80211tool.1"
+  ],
+  "qca-cfg80211tool-dev": []
+}

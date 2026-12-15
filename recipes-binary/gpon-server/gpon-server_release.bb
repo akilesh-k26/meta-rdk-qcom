@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "gpon-server "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc json-c json-hal-lib"
 PACKAGES = "gpon-server-dbg gpon-server-staticdev gpon-server-dev gpon-server-doc gpon-server-locale gpon-server"
 PACKAGES_DYNAMIC = "^gpon-server-locale-.*"

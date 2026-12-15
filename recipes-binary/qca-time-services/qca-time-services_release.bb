@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-time-services "
-inherit prebuilt
 PACKAGES = "qca-time-services-src qca-time-services-dbg qca-time-services-staticdev qca-time-services-dev qca-time-services-doc qca-time-services-locale  qca-time-services"
 PACKAGES_DYNAMIC = "^qca-time-services-locale-.*"
 SRC_URI = ""

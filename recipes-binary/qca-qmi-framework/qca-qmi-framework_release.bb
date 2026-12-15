@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-qmi-framework "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "qca-qmi-framework-qrtr qca-qmi-framework-dbg qca-qmi-framework-staticdev qca-qmi-framework-dev qca-qmi-framework-doc qca-qmi-framework-locale qca-qmi-framework"
 PACKAGES_DYNAMIC = "^qca-qmi-framework-locale-.*"

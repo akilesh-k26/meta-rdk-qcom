@@ -1,0 +1,9 @@
+{
+  "qti-license-pfm": [
+    "/etc/init.d/license-pfm",
+    "/lib/upgrade/keep.d/license-pfm",
+    "/usr/sbin/license-pfm-upgrade.sh"
+  ],
+  "qti-license-pfm-dbg": [],
+  "qti-license-pfm-dev": []
+}

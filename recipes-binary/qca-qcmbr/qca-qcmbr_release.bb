@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-qcmbr "
-inherit prebuilt
 PACKAGES = "qca-qcmbr-src qca-qcmbr-dbg qca-qcmbr-staticdev qca-qcmbr-dev qca-qcmbr-doc qca-qcmbr-locale  qca-qcmbr"
 PACKAGES_DYNAMIC = "^qca-qcmbr-locale-.*"
 SRC_URI = ""

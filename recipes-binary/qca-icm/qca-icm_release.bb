@@ -7,7 +7,6 @@ PR = "r1"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-icm "
-inherit prebuilt
 PACKAGES = "qca-icm-src qca-icm-dbg qca-icm-staticdev qca-icm-dev qca-icm-doc qca-icm-locale  qca-icm"
 PACKAGES_DYNAMIC = "^qca-icm-locale-.*"
 SRC_URI = ""

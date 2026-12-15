@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-pkcs11 "
-inherit prebuilt
 PACKAGES = "qca-pkcs11-src qca-pkcs11-dbg qca-pkcs11-staticdev qca-pkcs11-dev qca-pkcs11-doc qca-pkcs11-locale  qca-pkcs11"
 PACKAGES_DYNAMIC = "^qca-pkcs11-locale-.*"
 SRC_URI = ""

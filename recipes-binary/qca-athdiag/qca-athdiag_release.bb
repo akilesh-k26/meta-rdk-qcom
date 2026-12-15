@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "qca-athdiag "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "glibc"
 PACKAGES = "qca-athdiag-dbg qca-athdiag-staticdev qca-athdiag-dev qca-athdiag-doc qca-athdiag-locale qca-athdiag"
 PACKAGES_DYNAMIC = "^qca-athdiag-locale-.*"

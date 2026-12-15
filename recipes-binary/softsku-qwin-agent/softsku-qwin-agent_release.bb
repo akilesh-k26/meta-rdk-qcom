@@ -7,7 +7,8 @@ PR = "r0"
 PACKAGE_ARCH = "ipq52xx_64_rdk_broadband"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "softsku-qwin-agent "
-inherit prebuilt
+inherit bin_package
+require qcom-ipk-bin-package.inc
 DEPENDS += "bash curl gcc-runtime glibc json-c libcbor libgcc qti-softsku-license-loader-libs softsku-sdk"
 PACKAGES = "softsku-qwin-agent-dbg softsku-qwin-agent-staticdev softsku-qwin-agent-dev softsku-qwin-agent-doc softsku-qwin-agent-locale softsku-qwin-agent"
 PACKAGES_DYNAMIC = "^softsku-qwin-agent-locale-.*"

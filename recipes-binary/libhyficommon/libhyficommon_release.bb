@@ -7,7 +7,6 @@ PR = "r0"
 PACKAGE_ARCH = "aarch64"
 COMPATIBLE_MACHINE = "^ipq52xx_64-rdk-broadband$"
 PROVIDES += "libhyficommon "
-inherit prebuilt
 PACKAGES = "libhyficommon-src libhyficommon-dbg libhyficommon-staticdev libhyficommon-dev libhyficommon-doc libhyficommon-locale  libhyficommon"
 PACKAGES_DYNAMIC = "^libhyficommon-locale-.*"
 SRC_URI = ""
