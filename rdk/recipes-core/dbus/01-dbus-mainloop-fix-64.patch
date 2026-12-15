@@ -1,0 +1,12 @@
+Index: dbus-1.10.10/dbus/dbus.h
+===================================================================
+--- dbus-1.10.10.orig/dbus/dbus.h
++++ dbus-1.10.10/dbus/dbus.h
+@@ -43,6 +43,7 @@
+ #include <dbus/dbus-syntax.h>
+ #include <dbus/dbus-threads.h>
+ #include <dbus/dbus-types.h>
++#include <dbus/dbus-mainloop.h>
+ 
+ #undef DBUS_INSIDE_DBUS_H
+ 

@@ -1,0 +1,24 @@
+Index: dep-test/Makefile
+===================================================================
+--- /dev/null	1970-01-01 00:00:00.000000000 +0000
++++ dep-test/Makefile	2019-03-20 10:27:12.123321606 +0530
+@@ -0,0 +1,19 @@
++ifndef CC
++CC=$(CROSS)gcc
++endif
++
++EXEC = dep_test
++
++ifeq ($(ARCH),arm64)
++	src = dep_test.c sat_dep_test64.s
++else
++	src = dep_test.c sat_dep_test.s
++endif
++
++all: $(EXEC)
++
++$(EXEC): $(EXEC).c
++	$(CC) $(CFLAGS) $(LDFLAGS) -o $(EXEC) $(src)
++
++clean:
++	rm -f $(EXEC) *.o

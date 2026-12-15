@@ -1,0 +1,26 @@
+Index: security-tests/sat_module/sat_main.c
+===================================================================
+--- security-tests.orig/sat_module/sat_main.c
++++ security-tests/sat_module/sat_main.c
+@@ -9,8 +9,6 @@
+ #include <linux/uaccess.h>
+ #include <linux/vmalloc.h>
+ #include <linux/slab.h>
+-#include <linux/ion.h>
+-#include <linux/msm_ion.h>
+ 
+ 
+ #include "sat_module.h"
+@@ -299,8 +299,11 @@ static int __init test1_init(void)
+                 printk(KERN_ERR "DX sat: cdev_add() failed with error: %d\n", ret);
+                 return -EFAULT;
+         }
+-
++#if (LINUX_VERSION_CODE >= KERNEL_VERSION(6, 3, 0))
++       class_sat = class_create("satchardev");
++#else
+         class_sat = class_create(THIS_MODULE, "char");
++#endif
+         if (IS_ERR_OR_NULL(class_sat)) {
+                 cdev_del(&cdev_sat);
+                 unregister_chrdev_region(dev_sat, SAT_MINOR_CNT);

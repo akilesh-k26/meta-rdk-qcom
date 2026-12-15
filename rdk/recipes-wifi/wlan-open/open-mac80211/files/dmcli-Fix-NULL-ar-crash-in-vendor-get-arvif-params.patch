@@ -1,0 +1,15 @@
+--- a/drivers/net/wireless/ath/ath12k/qcn_extns/vendor_extn.c
++++ b/drivers/net/wireless/ath/ath12k/qcn_extns/vendor_extn.c
+@@ -11056,6 +11056,12 @@ static int ath12k_vendor_get_arvif_params(struct ath12k_link_vif *arvif,
+ 	struct ath12k *ar = arvif->ar;
+         int ret = -1;
+ 
++	/* Check if ar is NULL - can happen when link is not yet associated with a radio */
++	if (!ar) {
++		//ath12k_err(NULL, "arvif->ar is NULL for param %u, link may not be active\n", param);
++		return -EINVAL;
++	}
++
+ 	switch (param) {
+        case PARAM_RADIO_TXCHAINSOFT:
+                 *value = ar->cfg_tx_chainmask;

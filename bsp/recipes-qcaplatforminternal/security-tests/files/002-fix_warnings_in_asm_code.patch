@@ -1,0 +1,11 @@
+Index: dep-test/sat_dep_test.s
+===================================================================
+--- dep-test.orig/sat_dep_test.s	2019-03-15 17:24:20.749832516 +0530
++++ dep-test/sat_dep_test.s	2019-03-19 12:15:08.716675709 +0530
+@@ -11,4 +11,4 @@
+     .type asm_execute, %function
+ asm_execute:
+   mov lr, lr
+-  mov pc, lr
+\ No newline at end of file
++  mov pc, lr

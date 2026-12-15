@@ -1,0 +1,1141 @@
+{
+  "providers": 50,
+  "ipks": 162,
+  "layout": "flat",
+  "files": [
+    {
+      "provider": "ath6kl-utils",
+      "filename": "ath6kl-utils-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "ce74938420b38af4782559c2dcef007565d97ffe91982485a5b5e01284c2d1f9",
+      "bytes": 18156
+    },
+    {
+      "provider": "ath6kl-utils",
+      "filename": "ath6kl-utils-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "49ba3109ef356d7421f8154c2d805e1d17674b6fbf4d77acfcad44a4b9bbd61a",
+      "bytes": 790
+    },
+    {
+      "provider": "ath6kl-utils",
+      "filename": "ath6kl-utils_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "64d6da78546bd225797d2c39ff4c0d236bb0a17c9cba2327d410c7d559e25a43",
+      "bytes": 86594
+    },
+    {
+      "provider": "athtestcmd",
+      "filename": "athtestcmd-dbg_1.0-r1_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "bca3fb5eeac17e9927dfabffaaff27c615d2bf5e26e83d268e716fae9cf16053",
+      "bytes": 118474
+    },
+    {
+      "provider": "athtestcmd",
+      "filename": "athtestcmd-dev_1.0-r1_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "ce723aab19ca50cf95b712a56347946b4c78e80bb1d1656a81e142aa55d0e806",
+      "bytes": 766
+    },
+    {
+      "provider": "athtestcmd",
+      "filename": "athtestcmd_1.0-r1_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "6bdc9e35829b304b03571dc51a8d94ca1a635f501edf5f277d5a55cc9d9acb96",
+      "bytes": 60456
+    },
+    {
+      "provider": "clk-debug",
+      "filename": "clk-debug-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "b0159cc298fa34928df86dfe7b66fccbf1a617a93c715fef53adf638c94a868c",
+      "bytes": 694
+    },
+    {
+      "provider": "clk-debug",
+      "filename": "clk-debug-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "cf4441f1884b43f24d03d4346793408c6d9c17f3c5201573c5f5e3edff00c531",
+      "bytes": 726
+    },
+    {
+      "provider": "clk-debug",
+      "filename": "clk-debug_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "581717829980235446ec06dfb0f6f695d1ebf52b5f447de607d8df08038652d0",
+      "bytes": 12442
+    },
+    {
+      "provider": "common-headers",
+      "filename": "common-headers-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "c9747e7d7f7a76925d08a7a96534541a29a86ab0a741a39b83672f07880b16b3",
+      "bytes": 698
+    },
+    {
+      "provider": "common-headers",
+      "filename": "common-headers-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "813566a3f9c32e0a47c2daf8d05367cceae29fb26da4ababff8f26358c25d579",
+      "bytes": 18542
+    },
+    {
+      "provider": "diag-router",
+      "filename": "diag-router-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "05d55cecf7bdd1147c70401fc86ea312a77b6c74786ab14afa005baf04389555",
+      "bytes": 147930
+    },
+    {
+      "provider": "diag-router",
+      "filename": "diag-router-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "fdc0e030f8071772a5628bebc5397d60ed33bcade9b2efdc8b4c3333df03cdde",
+      "bytes": 770
+    },
+    {
+      "provider": "diag-router",
+      "filename": "diag-router_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "12c0ce4b61cf9ae9eb1422c9c8c85f7c9ae4b41ec087d3a3c32e6237895262cb",
+      "bytes": 198204
+    },
+    {
+      "provider": "gpio-debug",
+      "filename": "gpio-debug-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "cd291892d32505d14418844001711f57aa40675fbd35196f75ba4321844e5478",
+      "bytes": 694
+    },
+    {
+      "provider": "gpio-debug",
+      "filename": "gpio-debug-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "8fa2067cf12c874c6928bcf14ddb3850efcc4390b63df6251b84ba0c15067bee",
+      "bytes": 728
+    },
+    {
+      "provider": "gpio-debug",
+      "filename": "gpio-debug_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "ab9206fd13618f73124e8ffd6830a5796fd06bb1a4db8af2be94961156a4b844",
+      "bytes": 6076
+    },
+    {
+      "provider": "gpon-server",
+      "filename": "gpon-server-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "6dd0ead0cf57013d67e660479205c9983143e6c74f185706da890bbdfd69b9ba",
+      "bytes": 48270
+    },
+    {
+      "provider": "gpon-server",
+      "filename": "gpon-server-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "c87195c7d5a57ee660ed083295fabfca57b6b6e09ab1f43a563065f34248f192",
+      "bytes": 768
+    },
+    {
+      "provider": "gpon-server",
+      "filename": "gpon-server_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "90e9a90531d7bb1c10d98b1c2c8a077f7a5137179f7d92794f5eb9b476b6abdc",
+      "bytes": 73198
+    },
+    {
+      "provider": "minidump",
+      "filename": "minidump-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "42dfb6d241e6d9a6360776828406a93f45363d1aeb79833a121f28c8e3a74abe",
+      "bytes": 30012
+    },
+    {
+      "provider": "minidump",
+      "filename": "minidump-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "7cd6f054c18f50e0d4cc8261e1af78a37c3bfa76aff79a4edaa5df7423c31e04",
+      "bytes": 724
+    },
+    {
+      "provider": "minidump",
+      "filename": "minidump_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "6cc09edf21dac43ed53841ce8363851756856fb95fcade6765f66b2f04992d44",
+      "bytes": 6400
+    },
+    {
+      "provider": "myftm",
+      "filename": "myftm-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "dde4ccd0b723bff22f43128071e742489768c3878b6ae7d644ad509175f1c383",
+      "bytes": 83142
+    },
+    {
+      "provider": "myftm",
+      "filename": "myftm-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "bd3388f56a364d8c730fcd8da09f8d5dbcb8640f41700013586f7a503ce0f1d6",
+      "bytes": 800
+    },
+    {
+      "provider": "myftm",
+      "filename": "myftm_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "db31889aa5a5b4347783e511295816eef9ec621e9f8dd77bc5024ba60b5960d9",
+      "bytes": 25164
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "6a6a6c1e841ebead9dd025c636070bfa96eabfe8b69c575f3cbdf859174d404f",
+      "bytes": 333856
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-dsgem-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "89f83bd7a225fe7d584ae5d84dd0b8c5580aa305a532900a6a5659d138e44003",
+      "bytes": 13070
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-ifomci-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "ce1273876f52778fe84016e307dfb210bfcef3b177926e6a77f04223d62008be",
+      "bytes": 8388
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-iftrap-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "2ff5df347831a6af9d83c39637a02004d92a7a9233eaf116ea387e6babf3a147",
+      "bytes": 33542
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-os-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "65e174517b798a336154fbb458bca42a259315d06d54dd1976a3794065bf5ddd",
+      "bytes": 4382
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-otag-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "35dd8703f64a6d673ab2aafba53f85fa1303627001c7f1a25530a0a252ea9da1",
+      "bytes": 21550
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-poll-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "af2515283c0f15eaa27e79fad7b18ef2f42adbe3e9958e8f76251bcd8f89ea4b",
+      "bytes": 8428
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-ptp-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "20c31b5280c54e36563a87c306e3cf5af25fd23b6ea7336d9ffba804c23acba8",
+      "bytes": 2558
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-recorder-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "962d5faafedbf02ef9b66192318a9ba609a60865def3c332f0bf69b98e152c51",
+      "bytes": 6798
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-sniffer-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "5f4bb52b992b5fbbf2dd8d5afe69f61e4234a9a32fe61b43c6c531377bf9dd9f",
+      "bytes": 18240
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-sw-pmhd-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "ccc5ebd0b6509d4f6da152107ca88f11bbd19e56c93f99a3bd19ce18c19356da",
+      "bytes": 9602
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "kernel-module-pon-syscall-6.6.147+yocto_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "b80a61a0bc51fcd174cda6efbc7e86112b3dfc599f7504b2cad6150658b94fb8",
+      "bytes": 34200
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "nss-pon-drv-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "e99e5e7b9ffb9ac287a9da1405639e5f8984eb392e4bc6870c2ed5232939e4ca",
+      "bytes": 4493934
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "nss-pon-drv-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "e6e35798d14353104deba677658947205674a5cc05056778e96b0d9480c2a910",
+      "bytes": 92428
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "nss-pon-drv-staticdev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "486df29f89f27a4ce36edafce6b78ccd1193f64b4efd551b77eda45566f5593c",
+      "bytes": 98854
+    },
+    {
+      "provider": "nss-pon-drv",
+      "filename": "nss-pon-drv_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "592ac7c2b0b2b3b3ed57d314b6c814dd669ef82bb8e76c6a992a4f77d899e3cb",
+      "bytes": 64136
+    },
+    {
+      "provider": "omci-pon",
+      "filename": "omci-pon-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "d97a2c198c5e370539e8577df05db3cba40c64f76332862a03fac0d6a3f3969e",
+      "bytes": 696
+    },
+    {
+      "provider": "omci-pon",
+      "filename": "omci-pon-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "29fcd73e9434b350297c2fd65c940b3d66f183c801b757f4d37c11f672c2352f",
+      "bytes": 744
+    },
+    {
+      "provider": "omci-pon",
+      "filename": "omci-pon_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "482b1841e767c8c8d88352ed71510077e8e311327d1f43f55b5d2bf2b04958b0",
+      "bytes": 1115190
+    },
+    {
+      "provider": "package-manager-agent",
+      "filename": "package-manager-agent-dbg_1.0-r1_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "924e395b634e712821fa14129bdb31f0817794c38a560befb9b08a34cc4ce813",
+      "bytes": 533294
+    },
+    {
+      "provider": "package-manager-agent",
+      "filename": "package-manager-agent-dev_1.0-r1_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "73bcb1d3bc408f4ba812fdb5836bc13d8598457cefafd0986beed69bc1b1cc23",
+      "bytes": 806
+    },
+    {
+      "provider": "package-manager-agent",
+      "filename": "package-manager-agent_1.0-r1_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "0367e189d0568bed154fcf327639f9a0371cfba835b7681d0c392658cb24c58d",
+      "bytes": 50450
+    },
+    {
+      "provider": "qc-config",
+      "filename": "qc-config-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "a05a643060286cb3d6c4083c0dd5864a0c71e484b6077abdcaa5d2c2596515e3",
+      "bytes": 6156
+    },
+    {
+      "provider": "qc-config",
+      "filename": "qc-config-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "984e276730273330451f5418a1d0cb214d8b42de0606a97aa132572f8289771b",
+      "bytes": 1312
+    },
+    {
+      "provider": "qc-config",
+      "filename": "qc-config_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "43303fc27f901c9ff80847e1b5e33e05332413cf6b87c21db444f427ef231116",
+      "bytes": 7956
+    },
+    {
+      "provider": "qca-acfg",
+      "filename": "qca-acfg-dbg_1.0-r1_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "6ce24fdf9980f1fc9c1baafc0325828e8921c1cc5b3adaa2d6300f6f0ffeeb43",
+      "bytes": 7040
+    },
+    {
+      "provider": "qca-acfg",
+      "filename": "qca-acfg-dev_1.0-r1_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "f2deffa511dd203cfd3601359770373d24612c3a7e9eaddd6e30a45a9b005540",
+      "bytes": 788
+    },
+    {
+      "provider": "qca-acfg",
+      "filename": "qca-acfg_1.0-r1_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "64986215eceb8336c44b0d3d728272ad1b193768f762845d9a6a14cf4322b3a5",
+      "bytes": 25820
+    },
+    {
+      "provider": "qca-afc-daemon",
+      "filename": "qca-afc-daemon-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "c515dcd702bc4fe0f63e0f209ce0d7390b85bdb84f34d05b4b8c5e9475c3977f",
+      "bytes": 610630
+    },
+    {
+      "provider": "qca-afc-daemon",
+      "filename": "qca-afc-daemon-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "18537c9adb0ef712e78e2db43b8b19b6dfbf29bc0e9961529e5d2cb653aedb24",
+      "bytes": 794
+    },
+    {
+      "provider": "qca-afc-daemon",
+      "filename": "qca-afc-daemon_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "3a5efd9507f4f04c89424d44d09bed0605ff5083f0bb61864f27eeab9cedf204",
+      "bytes": 61882
+    },
+    {
+      "provider": "qca-afc-files",
+      "filename": "qca-afc-files-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "b07583845c652d9b5b4d52cf04126e0a416b5b0e814341357adb74cb1272f755",
+      "bytes": 700
+    },
+    {
+      "provider": "qca-afc-files",
+      "filename": "qca-afc-files-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "0d31c633db6a657d6b7dae6740b25d97f7ccbd52d99184569aed4c2bd592d828",
+      "bytes": 728
+    },
+    {
+      "provider": "qca-afc-files",
+      "filename": "qca-afc-files_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9bbf80549ae408cbae2d122d394fe8ec4cc1480294a1ede54bff016f3d648d53",
+      "bytes": 2888
+    },
+    {
+      "provider": "qca-afc",
+      "filename": "qca-afc-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "bf580439b5914b7f1a5eeda6cf16f7636f6391107320510eb40bc20be863f238",
+      "bytes": 575802
+    },
+    {
+      "provider": "qca-afc",
+      "filename": "qca-afc-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "defd093ccbea39f612d0b8f14858d5980af4ca551cd30c00695ad4ab7509b71c",
+      "bytes": 1278
+    },
+    {
+      "provider": "qca-afc",
+      "filename": "qca-afc_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "1b650ecf6d15a26e40484236a65de25bb0a1918c3d700470ea121da1e7627710",
+      "bytes": 56156
+    },
+    {
+      "provider": "qca-ath11k-fwtest",
+      "filename": "qca-ath11k-fwtest-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "5a9ce350b347b023935f770dafa15ef5f0a556cc421ffbf21cfc5f883bfe9ff9",
+      "bytes": 16782
+    },
+    {
+      "provider": "qca-ath11k-fwtest",
+      "filename": "qca-ath11k-fwtest-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "79d2173b34d63eecb3e8d73e91c93ef5053c0c39f79d3e2c0519ef06e9cdd21f",
+      "bytes": 762
+    },
+    {
+      "provider": "qca-ath11k-fwtest",
+      "filename": "qca-ath11k-fwtest_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "d2e58d50d324400110c4ec544487a192831677ae168373fa059c4d19b7bcec19",
+      "bytes": 4326
+    },
+    {
+      "provider": "qca-athdiag",
+      "filename": "qca-athdiag-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "ce5fb2a1468731bb6147f3fb8deaa9e1a7052c1ac04fd2a497ecac009a96efd7",
+      "bytes": 36062
+    },
+    {
+      "provider": "qca-athdiag",
+      "filename": "qca-athdiag-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "b1339593efe94cc2c46d78487df061d6e3618b19c3ebc7f7ad284eb3a7ecc4dc",
+      "bytes": 740
+    },
+    {
+      "provider": "qca-athdiag",
+      "filename": "qca-athdiag_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9045a12e78311bea80669a26bf55fc6e359b95c6603fa565a76ecd1c8df5841c",
+      "bytes": 4928
+    },
+    {
+      "provider": "qca-cfg80211",
+      "filename": "qca-cfg80211-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9c1d1cf4f939258560cfa25a40e5ceac968d1d8cbc946c65d5d9c4d7a5f558c6",
+      "bytes": 3436
+    },
+    {
+      "provider": "qca-cfg80211",
+      "filename": "qca-cfg80211-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "dd5b2fddcc02d43a7ce53b6dd2a2074980d13753fa3bc905f762298c30a596d7",
+      "bytes": 18334
+    },
+    {
+      "provider": "qca-cfg80211",
+      "filename": "qca-cfg80211_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "38bad9c7bace7b618fd874f6b025f8886062197cd5d4a58def0076adccabb43d",
+      "bytes": 9332
+    },
+    {
+      "provider": "qca-cfg80211tool",
+      "filename": "qca-cfg80211tool-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "47d601727ce56e09761c0938225b68b805557795dc9db8a63ccc61d024984503",
+      "bytes": 5228
+    },
+    {
+      "provider": "qca-cfg80211tool",
+      "filename": "qca-cfg80211tool-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "7e55e74b943dfefad83b72948fe4c7f9811b49cb03512b9c61dcd54513f4821c",
+      "bytes": 842
+    },
+    {
+      "provider": "qca-cfg80211tool",
+      "filename": "qca-cfg80211tool_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "7bea2d0083aedd8fff8040a0175ee0a3a9e2ea22b34bc903b5a82803b90bd3c2",
+      "bytes": 32102
+    },
+    {
+      "provider": "qca-cfr-tools",
+      "filename": "qca-cfr-tools-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "f8100a574ad83fd4c3e096fc28bcd1490a1a13981f85663b8ae2b72243b12c4b",
+      "bytes": 7686
+    },
+    {
+      "provider": "qca-cfr-tools",
+      "filename": "qca-cfr-tools-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "5599dae915f00bb8406d32ca2911c8205f6f343671033fb8bb194b31dc04e705",
+      "bytes": 756
+    },
+    {
+      "provider": "qca-cfr-tools",
+      "filename": "qca-cfr-tools_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "a776440728227bca30817240178d68476d82481b59d7b1d2cd72d9149ec0094d",
+      "bytes": 3460
+    },
+    {
+      "provider": "qca-cnssdiag",
+      "filename": "qca-cnssdiag-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "f0a67672727e6bfb0d764e1b459bb022a287aa47c3ba4a5ce00698adb03d271e",
+      "bytes": 215948
+    },
+    {
+      "provider": "qca-cnssdiag",
+      "filename": "qca-cnssdiag-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "b0ad1ed3ba34beec90826e37ae10a3149eca7a8ea53b6736193001b78cc00f30",
+      "bytes": 750
+    },
+    {
+      "provider": "qca-cnssdiag",
+      "filename": "qca-cnssdiag_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "0a1a8bc3ebdd27cd404046159017c8bd0a243609c0fe099ea90f3d82121c6dde",
+      "bytes": 43916
+    },
+    {
+      "provider": "qca-diag",
+      "filename": "qca-diag-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "107eb051451563540cb1c0a858760ff62b0019005d3574349058bcf98f3a28da",
+      "bytes": 231210
+    },
+    {
+      "provider": "qca-diag",
+      "filename": "qca-diag-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "0b08430ba7bf0be419a0186a8fe71e89f808946d32b37e2ee47a902c0502d350",
+      "bytes": 98342
+    },
+    {
+      "provider": "qca-diag",
+      "filename": "qca-diag_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "cd8a1b1522e087987a3a0d71cbd9f6aed70d04b13013da1c0fc82a5bb99527e2",
+      "bytes": 316722
+    },
+    {
+      "provider": "qca-ftm",
+      "filename": "qca-ftm-dbg_1.0-r1_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "12014a10f689da73e306acbba91df1d5ba17ba69979faae1f37b51f3aecadd38",
+      "bytes": 126740
+    },
+    {
+      "provider": "qca-ftm",
+      "filename": "qca-ftm-dev_1.0-r1_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "112dfa1a77aae234db97631f6a6a9bb8b419eacf3d379f91cc54638da9459149",
+      "bytes": 742
+    },
+    {
+      "provider": "qca-ftm",
+      "filename": "qca-ftm_1.0-r1_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9b8110681edf8cd8695a9a777f8429420003460b2c0ee9ec9c20b521d9e839cb",
+      "bytes": 13586
+    },
+    {
+      "provider": "qca-hapd-supp-macsec",
+      "filename": "qca-hapd-supp-macsec-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "2ff9e89d3d97ea57e749dc73ac34a831ad1a7640f46448747c33d01c05474aae",
+      "bytes": 4769690
+    },
+    {
+      "provider": "qca-hapd-supp-macsec",
+      "filename": "qca-hapd-supp-macsec-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "62f61bebe545f58a06bdca5076fed8a7e581e8ccce47dcdc4ae203b53c44a26a",
+      "bytes": 826
+    },
+    {
+      "provider": "qca-hapd-supp-macsec",
+      "filename": "qca-hapd-supp-macsec_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "2d3dee7fb0705ac75df0332ea198ec94aabe128f126aff628f1c9de1cfa905ce",
+      "bytes": 1240506
+    },
+    {
+      "provider": "qca-hapd-supp",
+      "filename": "qca-hapd-supp-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "66b20c008023066089dce4533c8251b63d600bb02b7250a30ec37fd5557b52b8",
+      "bytes": 5552820
+    },
+    {
+      "provider": "qca-hapd-supp",
+      "filename": "qca-hapd-supp-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "58ff5aa9134ab0cacfd345a8548a368d71f1f6a1eac679def22a742a119bf22c",
+      "bytes": 110104
+    },
+    {
+      "provider": "qca-hapd-supp",
+      "filename": "qca-hapd-supp_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "ee2859ec27c2fa5e442d7599800297c0be6d542bd8428291360bd9399946fb8c",
+      "bytes": 1446858
+    },
+    {
+      "provider": "qca-location",
+      "filename": "qca-location-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "34e3abe0902e3fab3a81b49a3dd759efc48e4816a4e9e9c6a2d3d56da2a36642",
+      "bytes": 515292
+    },
+    {
+      "provider": "qca-location",
+      "filename": "qca-location-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "f776b2a3c076dd1da085da806d1ea2a6e72fd114243e3ed244b86ff023fe66e5",
+      "bytes": 780
+    },
+    {
+      "provider": "qca-location",
+      "filename": "qca-location_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "021218c8ae058f58107df9f6394c5467032806ce8f0517b89bf425d6510b6474",
+      "bytes": 45744
+    },
+    {
+      "provider": "qca-nsm-app",
+      "filename": "qca-nsm-app-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "68c7368abc0c270c1a44677904e00367816f833897356eadb241cb3d078e412c",
+      "bytes": 8510
+    },
+    {
+      "provider": "qca-nsm-app",
+      "filename": "qca-nsm-app-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "65535bb192ded10bd2971e0a4ccc4c4fe0283cbd65cf7be0829a0ac7fb861e9e",
+      "bytes": 770
+    },
+    {
+      "provider": "qca-nsm-app",
+      "filename": "qca-nsm-app_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "3405b5c92ca14a6bd1c419ffad83645ac202db5cf6bccfd7c9bb3886e2b92c3b",
+      "bytes": 4286
+    },
+    {
+      "provider": "qca-nsm-lib",
+      "filename": "qca-nsm-lib-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "9b9ecf51c53bbc40b6d240c464b9425cbcbe7f137e4f1aa55e9a2cce3d0debda",
+      "bytes": 10138
+    },
+    {
+      "provider": "qca-nsm-lib",
+      "filename": "qca-nsm-lib-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "e192c4ba58d8e8e072a028d3d9149a7d3cd8395ff98e31d2ad39f8cfaff1375a",
+      "bytes": 1940
+    },
+    {
+      "provider": "qca-nsm-lib",
+      "filename": "qca-nsm-lib_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "038bf8195f6ebcd27d54a0efedc7b4c9bc4b6ac4d4629bc49578c4da3771e2a2",
+      "bytes": 4434
+    },
+    {
+      "provider": "qca-qmi-framework",
+      "filename": "qca-qmi-framework-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "91c496ebbfa0f8045df7a7b8583212ab9596b73640dae74394ae96a1b82c80ea",
+      "bytes": 136968
+    },
+    {
+      "provider": "qca-qmi-framework",
+      "filename": "qca-qmi-framework-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "2ab71fe89dbfcd28ab9cc577dc1cb93367b780547eb4f1ba935348281540a991",
+      "bytes": 23228
+    },
+    {
+      "provider": "qca-qmi-framework",
+      "filename": "qca-qmi-framework-qrtr_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "51955e4b7c1d5871fa835ade190833960f7e7bad601da82bb32bfdb5c81497e9",
+      "bytes": 138198
+    },
+    {
+      "provider": "qca-qmi-framework",
+      "filename": "qca-qmi-framework_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "16f5a30ff2f8d29aad899499ac32ff86200f14795173d7707e9fb03825e91b44",
+      "bytes": 50130
+    },
+    {
+      "provider": "qca-sal-qos-test",
+      "filename": "qca-sal-qos-test-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "73b1aa5d69be3e13ad1efeee4a58d2f56ec7646e890f8147fad88baf4941ce8f",
+      "bytes": 716
+    },
+    {
+      "provider": "qca-sal-qos-test",
+      "filename": "qca-sal-qos-test-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "db6ff7668fe15f63e1a7bcb86756262cf73920ec34c0b73616b69a8859a11683",
+      "bytes": 772
+    },
+    {
+      "provider": "qca-sal-qos-test",
+      "filename": "qca-sal-qos-test_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "c80065efaa4871acfedcd4b0f7366196ef3563da88338374596074a75c203443",
+      "bytes": 974
+    },
+    {
+      "provider": "qca-sal-qos",
+      "filename": "qca-sal-qos-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "78363542016f129cd96364e2816dc57fa08a37060f5b44f3bd377f31032cf5a2",
+      "bytes": 5682
+    },
+    {
+      "provider": "qca-sal-qos",
+      "filename": "qca-sal-qos-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "0667aa578f0ffe7e1b6b187b2f77f2377dac28a6efca63ab04c87bcdfa7e9f4a",
+      "bytes": 1992
+    },
+    {
+      "provider": "qca-sal-qos",
+      "filename": "qca-sal-qos_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "727b0521f1589bfd6775789a951d57fa4d32b7f958f6c1de6a391dd6b04e3c28",
+      "bytes": 3800
+    },
+    {
+      "provider": "qca-sal-rule-test",
+      "filename": "qca-sal-rule-test-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "b5aa86ddd7de98492c6664a2e9c142d6d8db0b41dfbdd1aabaf267c2fe5238c3",
+      "bytes": 718
+    },
+    {
+      "provider": "qca-sal-rule-test",
+      "filename": "qca-sal-rule-test-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "619084636a84cb8fe964b4374b7a3e04bc7d0570f023a98e45dfa735d189f3ec",
+      "bytes": 778
+    },
+    {
+      "provider": "qca-sal-rule-test",
+      "filename": "qca-sal-rule-test_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "63618729929c039d5cdcaf8b1e7c2a495731ecbf85bd3aaff409ff46366d2b2a",
+      "bytes": 1254
+    },
+    {
+      "provider": "qca-sal-rule",
+      "filename": "qca-sal-rule-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "ae912f6f7b3b128a2f768a037493e6000dbb9ada7fdd90e78f896c179b069130",
+      "bytes": 10970
+    },
+    {
+      "provider": "qca-sal-rule",
+      "filename": "qca-sal-rule-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "167658dd80cf7663abdc85d969da0a371783801ce932ba45e009c52a12a1baf6",
+      "bytes": 4486
+    },
+    {
+      "provider": "qca-sal-rule",
+      "filename": "qca-sal-rule_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "6c8bc044bd86958206e4398a62acbfb287dd65ece1c7e0f2f93650bb6b69073b",
+      "bytes": 6480
+    },
+    {
+      "provider": "qca-thermal-engine",
+      "filename": "qca-thermal-engine-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "b4a884cdaeece804be8ac6d3353df7b6ad871acbba2b2a6243c2afb25d52baf6",
+      "bytes": 121270
+    },
+    {
+      "provider": "qca-thermal-engine",
+      "filename": "qca-thermal-engine-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "53e446f3aa25d7e6d3ade6ed363beeb5935ac5fbca553c76dd33dc567bb373e4",
+      "bytes": 760
+    },
+    {
+      "provider": "qca-thermal-engine",
+      "filename": "qca-thermal-engine_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "4e045492fa7dab061d795692174abce5dd853277cd1fd23417aa54ca75352c32",
+      "bytes": 174680
+    },
+    {
+      "provider": "qca-udtool",
+      "filename": "qca-udtool-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "d277c3edcbccb06309b21c33eb49081fa51624915584f4eb9fb62a4754be86ff",
+      "bytes": 103946
+    },
+    {
+      "provider": "qca-udtool",
+      "filename": "qca-udtool-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "b5298b163506e3e41f24221042976639794f02ff91e02056b04e60e7d25df969",
+      "bytes": 746
+    },
+    {
+      "provider": "qca-udtool",
+      "filename": "qca-udtool_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "44bac084d9d17e9f2f0e5e34c96ff9e7f5e3b8724c4646aee74b1245eee7e254",
+      "bytes": 43336
+    },
+    {
+      "provider": "qca-wifi-scripts",
+      "filename": "qca-wifi-scripts-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "72e82019464532ac52681ec98ee8038d0fbf0ed6080958cde9751ba6775ce786",
+      "bytes": 704
+    },
+    {
+      "provider": "qca-wifi-scripts",
+      "filename": "qca-wifi-scripts-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "467a24d6c700bac1df150aaf5070cf51aa051621432bf85729efa1d345ca41ae",
+      "bytes": 734
+    },
+    {
+      "provider": "qca-wifi-scripts",
+      "filename": "qca-wifi-scripts_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "d35dfeac1f958c69fab984af424e512d201beb0872639e1661509a1bd85d3651",
+      "bytes": 936
+    },
+    {
+      "provider": "qca-wlanfw-upgrade",
+      "filename": "qca-wlanfw-upgrade-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "aebf55034cf7678d91bfb19875565eca95073a6b50c1066805ce5fcf31818480",
+      "bytes": 706
+    },
+    {
+      "provider": "qca-wlanfw-upgrade",
+      "filename": "qca-wlanfw-upgrade-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "84d4e19cded8464b66ba509455cdfca410766d1577ab6ea9033b77244d11764f",
+      "bytes": 754
+    },
+    {
+      "provider": "qca-wlanfw-upgrade",
+      "filename": "qca-wlanfw-upgrade_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9a9cd794a7429840cbe22d7b9f40f0f290daf1dc9818e88c2d3a433eac48c0c6",
+      "bytes": 2528
+    },
+    {
+      "provider": "qti-encrypt",
+      "filename": "qti-encrypt-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "713517685de4f16ed282cde6cd324dd6e9c7a91853845bc9277fefc81c9b45d8",
+      "bytes": 706
+    },
+    {
+      "provider": "qti-encrypt",
+      "filename": "qti-encrypt-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "e32f9f07f382fb5f61ae682302f89549d1e18f6b0367391f9550a82edc82920b",
+      "bytes": 746
+    },
+    {
+      "provider": "qti-encrypt",
+      "filename": "qti-encrypt_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "a97e66ef35fc98b3f59d83d01881f0308697c0f8b9bbc17ca757026e7cc96abf",
+      "bytes": 490950
+    },
+    {
+      "provider": "qti-license-pfm",
+      "filename": "qti-license-pfm-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "e4b23453a6f1369c6144baca72d13a97d52fbb9b960d06c1572655f96efb8200",
+      "bytes": 746
+    },
+    {
+      "provider": "qti-license-pfm",
+      "filename": "qti-license-pfm-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "4e58260e9f397615d5ce8ec8a50da0d22714651a409a5ebbc5bb4f243826eecb",
+      "bytes": 774
+    },
+    {
+      "provider": "qti-license-pfm",
+      "filename": "qti-license-pfm_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "1c60a5fb9dc9aec244f4228d1f9e235ed48c9ccbd3aa5f6555c1fc5b0389ede4",
+      "bytes": 2302
+    },
+    {
+      "provider": "qti-mfg-provision",
+      "filename": "qti-mfg-provision-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "ceb700153961f8f37284c99d1805443b1a1eda07e919b0c0cc0406a01ff0d167",
+      "bytes": 6702
+    },
+    {
+      "provider": "qti-mfg-provision",
+      "filename": "qti-mfg-provision-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "8b14f0453242e9be385020be7a809534587907508adf50f9f74f93c361332507",
+      "bytes": 760
+    },
+    {
+      "provider": "qti-mfg-provision",
+      "filename": "qti-mfg-provision_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "dec69b1ec36eeea7db3b979f041ff46f88eb38544ec587ef6c2142164d86d986",
+      "bytes": 3918
+    },
+    {
+      "provider": "qti-pairing",
+      "filename": "qti-pairing-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "2f677569409da958307f4672bb2195a5290f60b8d0e1111972c58ac0607bf817",
+      "bytes": 704
+    },
+    {
+      "provider": "qti-pairing",
+      "filename": "qti-pairing-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "61fd15920a96a1ed413405d0ea3bc8e97c7c34981b7785154d066b1f64420768",
+      "bytes": 742
+    },
+    {
+      "provider": "qti-pairing",
+      "filename": "qti-pairing_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "d8d4ee7ff5605c8087cc869aefa88bc91842dab3f53dac90ace8651d76fe2feb",
+      "bytes": 1383680
+    },
+    {
+      "provider": "qti-provisioning",
+      "filename": "qti-provisioning-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "8d3650b455d44db06c85018a7461a1323f5ceb59c0de79b32eced12d829ea49d",
+      "bytes": 710
+    },
+    {
+      "provider": "qti-provisioning",
+      "filename": "qti-provisioning-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "20b10be4978f89ab6c25d6faa093c6227515c8adf576fc4a4e2c0590e624682d",
+      "bytes": 748
+    },
+    {
+      "provider": "qti-provisioning",
+      "filename": "qti-provisioning_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "707cbb6126a120390f5944774815a72fd1e5cb76a5054d9cafa33feeae5036e3",
+      "bytes": 1393764
+    },
+    {
+      "provider": "qti-softsku-license-loader-libs",
+      "filename": "qti-softsku-license-loader-libs-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "922b20120973dbce7158a2e23456fba050ea29dfd7e56bf69f7fc1c7a8990e39",
+      "bytes": 13854
+    },
+    {
+      "provider": "qti-softsku-license-loader-libs",
+      "filename": "qti-softsku-license-loader-libs-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "21a446df33ac71aced73270b7cf7833af3f632bb843f9f2c02aacb308391b2f1",
+      "bytes": 1368
+    },
+    {
+      "provider": "qti-softsku-license-loader-libs",
+      "filename": "qti-softsku-license-loader-libs_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "23b010f0274c33252fc4e459d4230ebb26e7df6ff25e149794681e76affdf0a5",
+      "bytes": 32180
+    },
+    {
+      "provider": "softsku-qwin-agent",
+      "filename": "softsku-qwin-agent-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "502844af97292ea0eecde6b015c79322c5041c3cccb0aa1f5193a7bddcdf0433",
+      "bytes": 326344
+    },
+    {
+      "provider": "softsku-qwin-agent",
+      "filename": "softsku-qwin-agent-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "3a33bb6444dff124837d31567e9fc0745754e3793ab0963f21d372879371b6ea",
+      "bytes": 842
+    },
+    {
+      "provider": "softsku-qwin-agent",
+      "filename": "softsku-qwin-agent_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "ef38ab56b7d933526c892f2e7f70bd9f918e5b65518eaffdeb0dc4e49f78276a",
+      "bytes": 81320
+    },
+    {
+      "provider": "softsku-sdk",
+      "filename": "softsku-sdk-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "7004b660a7ec04509600c4afca62b1cd9b69b52ed85e284a95d7943e6f3aca5f",
+      "bytes": 7368
+    },
+    {
+      "provider": "softsku-sdk",
+      "filename": "softsku-sdk-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "c332949a3125937d12c371fa2ae68dc2b74a8d9db99e770a5d28a829a292d04c",
+      "bytes": 1436
+    },
+    {
+      "provider": "softsku-sdk",
+      "filename": "softsku-sdk_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "ecdd6ffdc3b540e9521a9ab597ad0290dfaa27c626443e289f1b5b049432f88a",
+      "bytes": 4314
+    },
+    {
+      "provider": "udp-clf",
+      "filename": "udp-clf-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "929b5245b3add200c78f98d22aabb816de2c4ce0b0ea77a3481008e98ad44bbd",
+      "bytes": 15600
+    },
+    {
+      "provider": "udp-clf",
+      "filename": "udp-clf-dev_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "f268ee20f3dd0b2b7af3c5d1083a5bb4f0e61268cb7a54e775930b1952416856",
+      "bytes": 808
+    },
+    {
+      "provider": "udp-clf",
+      "filename": "udp-clf_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "0c1223f16bb83ba2e7611324f7f8b67b4f658d17dd9b9158dcf79d78ac9a3ff1",
+      "bytes": 8112
+    },
+    {
+      "provider": "wasm-container-interfaces",
+      "filename": "wasm-container-interfaces-dbg_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "1187f012271c7842dd8771e6369a6325cb714bb314bbc5ab021a907db55343a0",
+      "bytes": 8652
+    },
+    {
+      "provider": "wasm-container-interfaces",
+      "filename": "wasm-container-interfaces_1.0-r0_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "7ef47f9d94a5b867fb123e94b67989c6104eae3d529d2740dfd5aa424bba26c0",
+      "bytes": 181236
+    },
+    {
+      "provider": "wifitelemetry",
+      "filename": "wifitelemetry-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "0d36d1028895c84421bf1fbb394da92f5eb45e909f60c6194e2400f017bba0da",
+      "bytes": 130866
+    },
+    {
+      "provider": "wifitelemetry",
+      "filename": "wifitelemetry-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "1bfa84da6c7f507e9114f0978d966d7e31d6932de4c3d9e3d6be88fcc3899b40",
+      "bytes": 21090
+    },
+    {
+      "provider": "wifitelemetry",
+      "filename": "wifitelemetry_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "bba0eaa87a05434ae4c4aae589601c3f2ada9b6cce4453e80135968233224395",
+      "bytes": 55878
+    }
+  ]
+}

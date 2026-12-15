@@ -1,0 +1,3 @@
+Binary BSP release for ipq52xx_64-rdk-broadband, RDK kirkstone.
+Run: bitbake rdk-generic-broadband-image
+See meta-cmf-qcom/README.md for release and source-interface limits.

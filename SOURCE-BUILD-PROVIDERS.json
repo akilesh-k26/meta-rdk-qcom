@@ -1,0 +1,371 @@
+{
+  "converted_from_prebuilt": [
+    "hal-dhcpv4c-generic",
+    "hal-ethsw-generic",
+    "hal-platform-generic",
+    "hal-vlan-generic",
+    "hal-wifi-generic",
+    "open-mac80211",
+    "qca-ssdk-shell",
+    "rdk-wifi-hal",
+    "rdk-wifi-libhostap"
+  ],
+  "prebuilt_IPKs_removed": [
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "5c6a573d3c5e5a31ba887a0a4b23e45212f3d9a3c0c5809b1263f2e00a00ca5e",
+      "bytes": 14916
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath-debug-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "d38a77456b4d961e9e3030ce7ca1f4cb8ba6e283d2ad95a966b91fa31d1049f5",
+      "bytes": 26830
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath11k-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "95efac07931b7b276119cedbd7f9a6e6f2dfd17cff69f5c82811981845433bf9",
+      "bytes": 288280
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath11k-ahb-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "24602882f1ec40aa6c0963c3db303ad884e21bf1939777cfe72cbfc6dcfa48d5",
+      "bytes": 9662
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath11k-pci-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "264dffddcd9ccf42d9612830e8877728530d81809f6279ecea4a82a4fcebc77b",
+      "bytes": 10448
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath12k-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "f5b6ad7fa1c74012d49afd16380db7d9ed394241f3cb361dabd432ba31b071de",
+      "bytes": 940146
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath12k-wifi6-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "6cd3013b3df502c2fdcc22785b35a8e6a6fc01bf4f9d268bc512d7ac58f58d98",
+      "bytes": 30088
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath12k-wifi7-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "b58a71d1e4dc51f8b7cd4c3629c3503ac79c0c0a13fc62c4423e4ecaf6ae603a",
+      "bytes": 103298
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-ath12k-wifi8-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "b40876d2698b9291892e8f7bb652b9953f766b5c575cb040ea7f5b3f7b048937",
+      "bytes": 190638
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-cfg80211-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "842459cc0a0163f292022b167bd5d5eb43b5996da66240758240606d1675e299",
+      "bytes": 196406
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-compat-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "8acaa4f7a102bf49cce983c952f34f70138bc96fd2d3a57d86328a47c7bcba4f",
+      "bytes": 2018
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-mac80211-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "e45d050e21b6ae3064cfc39d4e30dfca072c075cae3e2f5e6a320c3a32b5f4d5",
+      "bytes": 407766
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-mac80211-hwsim-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "05a462a0912f8415f27c1e38b6d45aa02a1c81c614a02c5c43210a5c584c41b2",
+      "bytes": 36758
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "kernel-module-sa-test-6.6.147+yocto_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "7eb8c397bea9ca7da62fa1cf79a72c17fd1463460a35429caca372137ce77ff9",
+      "bytes": 9214
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "open-mac80211-dbg_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "bde3510706f040820b79e94b9dc4ef53c6b0863d4c71d6ed727819ca19e39b50",
+      "bytes": 45010180
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "open-mac80211-dev_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "75fab322613c252515f3c052407721abf4f77aa3451635e9be0029b93f4c1f1c",
+      "bytes": 631896
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "open-mac80211-firmware-ath11k_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "76a6c3763d4b0e2c836a315db7b6d43709e5c7017f7d9b1bfd31a62667f3e12d",
+      "bytes": 734
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "open-mac80211-firmware-ath12k_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "e6a69e17c0fef6def6e5aef58ed480d6e1f7fd84bc1ba8d990bf432a3b234e17",
+      "bytes": 734
+    },
+    {
+      "provider": "open-mac80211",
+      "filename": "open-mac80211_6.6.15-r2_ipq52xx_64_rdk_broadband.ipk",
+      "architecture": "ipq52xx_64_rdk_broadband",
+      "sha256": "cff7319f905393a778eff5b6b030ca66ccbfea209ef4076174fb4c7eebea3712",
+      "bytes": 9552
+    },
+    {
+      "provider": "qca-ssdk-shell",
+      "filename": "qca-ssdk-shell-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "b69841c7167eb5ab28000de809e2e0540cf12d22fbf2755624836f0d5422a114",
+      "bytes": 690
+    },
+    {
+      "provider": "qca-ssdk-shell",
+      "filename": "qca-ssdk-shell-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "8abd45694a4611476049fddcdc30778ae9c4d8226a70f037693798e155a44e84",
+      "bytes": 718
+    },
+    {
+      "provider": "qca-ssdk-shell",
+      "filename": "qca-ssdk-shell_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9f5a71e3a8badad1bcd8fbbeef9bd52beed6921cfbdeec9c21b52bdf97064c92",
+      "bytes": 229134
+    },
+    {
+      "provider": "hal-dhcpv4c-generic",
+      "filename": "libapi-dhcpv4c-dbg_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "f018fbb5481c60e67d8ee0b10310355018806f5a3eb8941b32267218305f7392",
+      "bytes": 7278
+    },
+    {
+      "provider": "hal-dhcpv4c-generic",
+      "filename": "libapi-dhcpv4c-dev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "7333a43ede39c181b8c0afc9c0b0a2bc18d411fcce15d513e6fee7def6d52d7f",
+      "bytes": 916
+    },
+    {
+      "provider": "hal-dhcpv4c-generic",
+      "filename": "libapi-dhcpv4c-staticdev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "a8af00fbb04224744f01ef348f09bc7621bfc6032ed2a2a3189fdab9c7865870",
+      "bytes": 9048
+    },
+    {
+      "provider": "hal-dhcpv4c-generic",
+      "filename": "libapi-dhcpv4c0_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "6a5838ffd942ce5da1af7d5647da7bf25047d253f293f2588b5f4e19c2679c73",
+      "bytes": 4088
+    },
+    {
+      "provider": "hal-ethsw-generic",
+      "filename": "libhal-ethsw-dbg_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "18c26c573c8c53d5062110de8a0dd3b347e27ff71e10c2a90c8a862ccfa9690b",
+      "bytes": 24950
+    },
+    {
+      "provider": "hal-ethsw-generic",
+      "filename": "libhal-ethsw-dev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "3c1a1d3433c6478962a8386f77490a0ec1ab76e5c20506a7cfb1b58b48643baf",
+      "bytes": 890
+    },
+    {
+      "provider": "hal-ethsw-generic",
+      "filename": "libhal-ethsw-staticdev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "a5bbbb92970214ef45e18193400ee68b1cc73ce5ae89132328a57897dcbf791c",
+      "bytes": 38992
+    },
+    {
+      "provider": "hal-ethsw-generic",
+      "filename": "libhal-ethsw0_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "c08f8593c4164dca361befbe90314c447c88b2c04bf73795de5815191d49ff76",
+      "bytes": 14000
+    },
+    {
+      "provider": "hal-platform-generic",
+      "filename": "libhal-platform-dbg_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "fb6e5b6d46b032f337b2980b39c69176ae8cdc165dd880801b3a4ecf658ecb66",
+      "bytes": 22636
+    },
+    {
+      "provider": "hal-platform-generic",
+      "filename": "libhal-platform-dev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "d852afe2b7e951f787c6d8f8ffe1b232ca2f68e54394f33b4cc18b9612cf0fe6",
+      "bytes": 948
+    },
+    {
+      "provider": "hal-platform-generic",
+      "filename": "libhal-platform-staticdev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9fc2fb1cb0e1367f30c51116947f5f69d53e4593b8d9d607a55fea8e4241826a",
+      "bytes": 32808
+    },
+    {
+      "provider": "hal-platform-generic",
+      "filename": "libhal-platform0_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "537ae6efab53b797f2408eba8efc25b0df5f579cdcabc53d1ebe5847f7971559",
+      "bytes": 12032
+    },
+    {
+      "provider": "hal-vlan-generic",
+      "filename": "hal-vlan-generic-dbg_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "48ff975381be948954d7a4eaf00a5a70660c8afe208a3ff9ff7f1316f5ed02bb",
+      "bytes": 19572
+    },
+    {
+      "provider": "hal-vlan-generic",
+      "filename": "hal-vlan-generic-dev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "00f67f83d1d24cd660adf06c97e75b884b43b78e21b955e99a56c30460e45d4b",
+      "bytes": 894
+    },
+    {
+      "provider": "hal-vlan-generic",
+      "filename": "hal-vlan-generic-staticdev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "7d0f74bef5e47cca646623678cce572964d6240c2e9e818ef30631783d0bf851",
+      "bytes": 15392
+    },
+    {
+      "provider": "hal-vlan-generic",
+      "filename": "hal-vlan-generic_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "c3324965cd3e9e0451788b8ba0a2db7470a9ba726af00ed8460eebf1435bee1c",
+      "bytes": 10350
+    },
+    {
+      "provider": "hal-wifi-generic",
+      "filename": "hal-wifi-generic-dbg_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "1b1fc422513d4bac9431881652e16996f6993718bab843d45aa293ce4f2a0a59",
+      "bytes": 341234
+    },
+    {
+      "provider": "hal-wifi-generic",
+      "filename": "hal-wifi-generic-dev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "2fe636402eddd0de1c9449bd0b2ae12dcd6a1791b8e21745e67cb039eab15fbe",
+      "bytes": 956
+    },
+    {
+      "provider": "hal-wifi-generic",
+      "filename": "hal-wifi-generic-staticdev_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "4ac2f4f790aadbeed6b7dcdfb0fb3f0ddf776be63ed24fb2bd3c6e584fcfedbe",
+      "bytes": 317410
+    },
+    {
+      "provider": "hal-wifi-generic",
+      "filename": "hal-wifi-generic_1.0.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "2a8498bc6becf11a3ed084d8590c0736834ce3a608b3c4f43446774fc12270d4",
+      "bytes": 164966
+    },
+    {
+      "provider": "rdk-wifi-hal",
+      "filename": "librdk-wifihal-dbg_rdk8-1.0.0+git0+eeb577c467-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "b0c3fdcd479db08dd999de05c77c21d8c27302dc50ca23089559946c988035fe",
+      "bytes": 1028082
+    },
+    {
+      "provider": "rdk-wifi-hal",
+      "filename": "librdk-wifihal-dev_rdk8-1.0.0+git0+eeb577c467-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9837267e6395c109060fce39db2f29c3892824dc3852bdffd696225774893071",
+      "bytes": 45608
+    },
+    {
+      "provider": "rdk-wifi-hal",
+      "filename": "librdk-wifihal-staticdev_rdk8-1.0.0+git0+eeb577c467-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "9dcd19bea6112465f494e06d0606d48a40823f739fde2676ce201cd4ca68e8cb",
+      "bytes": 1907934
+    },
+    {
+      "provider": "rdk-wifi-hal",
+      "filename": "librdk-wifihal0_rdk8-1.0.0+git0+eeb577c467-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "86a38e202ce18bbd12b1eaf582086d71f7f5abeb72d7c10c977e7cd2e7061cde",
+      "bytes": 363944
+    },
+    {
+      "provider": "rdk-wifi-libhostap",
+      "filename": "libhostap-dbg_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "e0d65653cf9819eec4f99dce6d6b964ed2784c0ea08d73ba9f315f6e5e4cbc56",
+      "bytes": 5426776
+    },
+    {
+      "provider": "rdk-wifi-libhostap",
+      "filename": "libhostap-dev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "0663b832d75a3dcc10bd12b137029b3d2e3750f4475639fdf943b02678adabb1",
+      "bytes": 750730
+    },
+    {
+      "provider": "rdk-wifi-libhostap",
+      "filename": "libhostap-staticdev_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "4b41bc448e32ca91424f54747530a8e746469e2266b956e7cb3b8c846638bf73",
+      "bytes": 5760
+    },
+    {
+      "provider": "rdk-wifi-libhostap",
+      "filename": "libhostap0_1.0-r0_aarch64.ipk",
+      "architecture": "aarch64",
+      "sha256": "5a63529141e8f5cb0c4217e538e9063640165e35f1175be9357da9b572ede040",
+      "bytes": 1454478
+    }
+  ],
+  "source_projects_remain_in_customer_manifest": true,
+  "source_conversion_image_build_status": "passed",
+  "remaining_prebuilt_IPKs": 162,
+  "remaining_OSS_declared_IPKs_requiring_review": 0,
+  "validation_result": "/local/mnt/workspace/fourteen.one/prebuilt-build/all-oss-source-image-result.json",
+  "seven_provider_source_build_authorization": "User: u can build these 7 from source no problem."
+}

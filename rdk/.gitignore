@@ -1,0 +1,12 @@
+*.o
+.*.swp
+/recipes-ccsp
+/release
+*.orig
+*.rej
+*~
+.#*
+*#
+.emacs.desktop*
+TAGS*~
+git-src

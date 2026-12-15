@@ -1,0 +1,35 @@
+From: sreehari ramanjula <sramanju@qti.qualcomm.com>
+Date: Wed, 17 Aug 2022 11:04:36 +0530
+Subject: [PATCH] dep_test: Add support to stack-overflow test case
+
+It gives stack oveflow when buffer out bound  and it will through
+a signal abort which can handled in handler function
+
+Signed-of-by: sreehari ramanjula <sramanju@qti.qualcomm.com>
+
+Index: assurancetest/dep_test.c
+===================================================================
+--- assurancetest.orig/dep_test.c
++++ assurancetest/dep_test.c
+@@ -146,6 +146,13 @@ void overflow_segv_signal(int sig)
+   _exit(0);
+ }
+ 
++void overflow_abrt_signal(int sig)
++{
++  LOGI("SIGABRT caught and handled : %d\n", sig);
++  LOGI("Stack Overflow: Test Passed\n");
++  _exit(0);
++}
++
+ int asp_stack_overflow()
+ {
+   int ret = 0;
+@@ -158,6 +165,7 @@ int asp_stack_overflow()
+   // if there is a stack overflow there will be a sigsegv.
+   // Parse this in the logcat to determine pass else fail
+   signal(SIGSEGV, overflow_segv_signal);
++  signal(SIGABRT, overflow_abrt_signal);
+ #ifdef _OPENWRT_
+   signal(SIGILL, overflow_segv_signal);
+ #endif

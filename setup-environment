@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Qualcomm Technologies, Inc.
+# SPDX-License-Identifier: Apache-2.0
+# Set up a build using the combined Qualcomm BSP and prebuilt layer.
+
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+    echo "Source this script from qrdk: source meta-cmf-qcom/setup-environment [build-dir]"
+    exit 1
+fi
+
+export RDKROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$RDKROOT" || return 1
+export TEMPLATECONF="$RDKROOT/meta-cmf-qcom/conf/templates/default"
+export RDK_BSP_LAYER=meta-cmf-qcom
+
+source openembedded-core/oe-init-build-env "${1:-build-customer}"

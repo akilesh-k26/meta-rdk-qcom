@@ -1,0 +1,16 @@
+Index: git/src/rbus/rbus_handle.c
+===================================================================
+--- git.orig/src/rbus/rbus_handle.c
++++ git/src/rbus/rbus_handle.c
+@@ -26,9 +26,9 @@ static rtVector gHandleList = NULL;
+ 
+ #define VERIFY_NULL(T,R) if(NULL == T){ RBUSLOG_ERROR(#T" is NULL"); R; }
+ #define BUF_LEN 128
+-#define RBUS_GET_DEFAULT_TIMEOUT          15000   /* default timeout in miliseconds for GET API */
++#define RBUS_GET_DEFAULT_TIMEOUT          60000   /* default timeout in miliseconds for GET API */
+ #define RBUS_GET_WILDCARD_DEFAULT_TIMEOUT 120000  /* default timeout in miliseconds for Wildcard GET API */
+-#define RBUS_SET_DEFAULT_TIMEOUT          15000   /* default timeout in miliseconds for SET API */
++#define RBUS_SET_DEFAULT_TIMEOUT          60000   /* default timeout in miliseconds for SET API */
+ #define RBUS_SET_MULTI_DEFAULT_TIMEOUT    60000   /* default timeout in miliseconds for SET Multi API */
+ 
+ #define initStr(P,N) \

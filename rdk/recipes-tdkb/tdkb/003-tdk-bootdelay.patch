@@ -1,0 +1,20 @@
+diff --git a/agent/scripts/tdkb_launcher.sh b/agent/scripts/tdkb_launcher.sh
+index d4e2955..4d2f808 100644
+--- a/agent/scripts/tdkb_launcher.sh
++++ b/agent/scripts/tdkb_launcher.sh
+@@ -22,6 +22,15 @@
+ TDK_AGENT_RDM_PATH=/tmp/TDK/usr/ccsp/tdk/
+ TDK_AGENT_PATH=/usr/ccsp/tdk/
+ 
++while [ 1 ]; do
++        if [ -f "tmp/wifi_initialized" ]; then
++                sleep 10
++                break
++        else
++                sleep 5
++        fi
++done
++
+ if [ -f "$TDK_AGENT_PATH/StartTDK.sh" ]; then
+         echo "Found TDK-B Image but not RDM enabled"
+         echo "Invoking StartTDK.sh from $TDK_AGENT_PATH"

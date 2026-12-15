@@ -1,0 +1,35 @@
+From: sreehari ramanjula <sramanju@qti.qualcomm.com>
+Date: Wed, 17 Aug 2022 11:04:36 +0530
+Subject: [PATCH] dep_test: Add support to dep_test data test case
+
+It gives bus error when process try to access bad memory data
+
+Signed-of-by: sreehari ramanjula <sramanju@qti.qualcomm.com>
+
+Index: assurancetest/dep_test.c
+===================================================================
+--- assurancetest.orig/dep_test.c
++++ assurancetest/dep_test.c
+@@ -346,6 +346,14 @@ void adeptest_catch_segv_signal(int sig)
+   _exit(0);
+ }
+ 
++/* SIGBUS signal handler */
++void adeptest_catch_sigbus_signal(int sig)
++{
++  LOGI("Caught SIGBUS Signal. : %d\n", sig);
++  LOGI("Adep Test Passed\n");
++  _exit(0);
++}
++
+ int adep_test(char *subtest)
+ {
+   int ret = 0;
+@@ -358,6 +366,7 @@ int adep_test(char *subtest)
+     ret = adep_heap_execution_test();
+   }
+   if (!strcmp(subtest, "data")) {
++    signal(SIGBUS, adeptest_catch_sigbus_signal);
+     ret = adep_data_execution_test();
+   }
+   if (!strcmp(subtest, "code")) {

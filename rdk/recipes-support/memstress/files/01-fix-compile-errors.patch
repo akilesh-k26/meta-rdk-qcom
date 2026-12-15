@@ -1,0 +1,11 @@
+--- a/src/mem_stress.cpp
++++ b/src/mem_stress.cpp
+@@ -158,7 +158,7 @@
+         if (config.sleep_bw_ops)
+             usleep(config.sleep_bw_ops);
+         else
+-            pthread_yield();
++            sched_yield();
+     }
+ 
+ 

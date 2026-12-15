@@ -1,0 +1,503 @@
+diff --git a/coredump-upload.path b/coredump-upload.path
+index be2b897..4f14b02 100644
+--- a/coredump-upload.path
++++ b/coredump-upload.path
+@@ -21,7 +21,7 @@ Description=Path Exists
+ OnFailure=path-fail-notifier@%n.service
+ 
+ [Path]
+-PathChanged=/minidumps/
++PathExistsGlob=/tmp/[0-9]*_core.prog_*.signal_[0-9]*.[0-9]*
+ 
+ [Install]
+ WantedBy=multi-user.target
+diff --git a/coredump-upload.service b/coredump-upload.service
+index 25ca2f0..60609f2 100644
+--- a/coredump-upload.service
++++ b/coredump-upload.service
+@@ -23,7 +23,8 @@ After=network-online.target
+ Requires=network-online.target
+ 
+ [Service]
+-#Environment="TS="
+-#Type=oneshot
+-#RemainAfterExit=yes
+-ExecStart=/bin/busybox sh -c '/lib/rdk/uploadDumps.sh "" 0 '
++ExecStart=/bin/busybox sh -c '/lib/rdk/uploadDumps.sh "" 1'
++Type=oneshot
++
++[Install]
++WantedBy=multi-user.target
+-- 
+2.25.1
+
+diff --git a/uploadDumps.sh b/uploadDumps.sh
+index a0e7592..bf9551e 100755
+--- a/uploadDumps.sh
++++ b/uploadDumps.sh
+@@ -46,8 +46,23 @@ if [ -f $RDK_PATH/exec_curl_mtls.sh ]; then
+      . $RDK_PATH/exec_curl_mtls.sh
+ fi
+ 
+-if [ -f /lib/rdk/uploadDumpsToS3.sh ]; then
+-     . /lib/rdk/uploadDumpsToS3.sh
++if [ "$BOX_TYPE" = "ipq" ];then
++	DEVICE_TYPE=broadband
++	CORE_PATH="/tmp"
++	upload_flag="/tmp/crashupload_failed.$$"
++	rm -f "$upload_flag"
++	ENABLE_CRASHUPLOAD_TO_HTTP=$(qc-config get crashupload_to_http 2>/dev/null)
++	[ "$ENABLE_CRASHUPLOAD_TO_HTTP" = "1" ] || ENABLE_CRASHUPLOAD_TO_HTTP=0
++	# Set the core type as ARM as this information is not available
++	# in /proc/cpuinfo as the uploadDumpsUtils.sh script expects
++fi
++
++if [ "$BOX_TYPE" = "ipq" ];then
++	if [ "$ENABLE_CRASHUPLOAD_TO_HTTP" = "0" ]; then
++		if [ -f /lib/rdk/uploadDumpsToS3.sh ]; then
++			. /lib/rdk/uploadDumpsToS3.sh
++		fi
++	fi
+ fi
+ 
+ if [ -f /lib/rdk/getSecureDumpStatus.sh ];then
+@@ -68,11 +83,17 @@ if [ "x$UPLOAD_FLAG" = "xsecure" ];then
+         MINIDUMPS_PATH="/opt/secure/minidumps"
+ else
+         CORE_PATH="/var/lib/systemd/coredump"
++	if [ "$BOX_TYPE" = "ipq" ];then
++		CORE_PATH="/tmp"
++	fi
+         MINIDUMPS_PATH="/opt/minidumps"
+ fi
+ 
+ if [ "$DEVICE_TYPE" = "broadband" ];then
+         CORE_PATH="/minidumps"
++	if [ "$BOX_TYPE" = "ipq" ];then
++		CORE_PATH="/tmp"
++	fi
+         LOG_PATH="/rdklogs/logs"
+         if [ ! -d $LOG_PATH ];then mkdir -p $LOG_PATH; fi
+         if [ "$MULTI_CORE" = "yes" ] ;then
+@@ -95,8 +116,8 @@ if [[ ! -f $CORE_LOG ]]; then
+     chmod a+w $CORE_LOG
+ fi
+ 
+-#Check for coredump and minidump files
+-if [ "$DEVICE_TYPE" = "broadband" ];then
++#As minidumps are not used in BOX_TYPE ipq, skipping it for minidump condition. The core dump files will be handled instead.
++if [ "$DEVICE_TYPE" = "broadband" ] && [ "$BOX_TYPE" != "ipq" ];then
+     if [ ! -e $CORE_PATH/*.dmp ]; then exit 0; fi
+ elif [ "$DEVICE_TYPE" = "extender" ];then
+     if [ ! -e $CORE_PATH/*.dmp ]; then exit 0; fi    
+@@ -400,7 +421,9 @@ cleanup()
+ 
+ finalize()
+ {
+-    cleanup
++    if [ "$BOX_TYPE" != "ipq" ]; then
++    	cleanup
++    fi
+     [ -f "$crashLoopFlagFile" ] && rm -f "$crashLoopFlagFile"
+     remove_lock $LOCK_DIR_PREFIX
+     remove_lock "$TIMESTAMP_FILENAME"
+@@ -430,8 +453,13 @@ trap 'sigterm_function' SIGTERM
+ 
+ if [ "$DUMP_FLAG" == "1" ] ; then
+     logMessage "starting coredump processing"
+-    WORKING_DIR="$CORE_PATH"
+-    DUMPS_EXTN=*core.prog*.gz*
++    if [ "$BOX_TYPE" = "ipq" ]; then
++    	WORKING_DIR="/tmp"
++	DUMPS_EXTN=*core.prog*
++    else
++	WORKING_DIR="$CORE_PATH"
++	DUMPS_EXTN=*core.prog*.gz*
++    fi
+     TARBALLS=*.core.tgz
+     #to limit this to only one instance at any time..
+     LOCK_DIR_PREFIX="/tmp/.uploadCoredumps"
+@@ -666,8 +694,12 @@ is_box_rebooting()
+     fi
+ }
+ # Get the MAC address of the box
+-read -r MAC < /tmp/.macAddress
+-MAC="${MAC//:}"
++if [ "$BOX_TYPE" = "ipq" ]; then
++	MAC=`ifconfig erouter0 | grep HWaddr | awk '{print $NF}' | sed 's/://g'`
++else
++	read -r MAC < /tmp/.macAddress
++	MAC="${MAC//:}"
++fi
+ 
+ # Ensure MAC is not empty
+ checkMAC
+@@ -676,8 +708,89 @@ logMessage "Mac address is $MAC"
+ count=$(find "$WORKING_DIR" -name "$DUMPS_EXTN" | wc -l)
+ if [ $count -eq 0 ]; then logMessage "No ${DUMP_NAME} for uploading exiting" ; exit 0; fi
+ 
+-cleanup
++if [ "$BOX_TYPE" != "ipq" ]; then
++	cleanup
++fi
+ logMessage "Portal URL: $PORTAL_URL"
++saveCoreDump()
++{
++    count=`ls $CORE_PATH | grep ".core.tgz" | wc -l`
++    while [ $count -gt 5 ]; do
++        olddumps=`ls -t $CORE_PATH | grep ".core.tgz" | tail -1`
++        logMessage "Removing old dump $olddumps"
++        rm -rf $CORE_PATH/$olddumps
++        count=`ls $CORE_PATH | grep ".core.tgz" | wc -l`
++    done
++    logMessage "Total pending coredumps : $count"
++}
++
++ipq_upload()
++{
++    local file=$(basename $1)
++
++    count=`find "$WORKING_DIR" -name "$file" | wc -l`
++    if [ $count -eq 0 ]; then logMessage "ERROR:UPLOAD_FAILED:No ${file} for uploading In Dir:${WORKING_DIR}" ; exit 0; fi
++
++    logMessage "Original File Name : $file"
++    logMessage "Value Required for Check : ${file:0:3}"
++    logMessage "ipq_upload $1 and partnerId=$partnerId"
++
++    if [ "${file:0:3}" == "mac" ]; then
++        # Update upload time to corefile from uploadToS3 function.
++        corefiletime=`echo $file | awk -F '_' '{print substr($2,4)}'`
++        logMessage "$DUMP_NAME file timestamp received to upload to HTTP Server: $corefiletime"
++    else
++        # Update upload time to corefile from uploadToS3 function.
++        corefiletime=`echo $file | awk -F '_' '{print substr($3,4)}'`
++        logMessage "$DUMP_NAME file timestamp received to upload to HTTP Server: $corefiletime"
++    fi
++
++    uploadcurtime=`date +%Y-%m-%d-%H-%M-%S`
++    logMessage "$DUMP_NAME file timestamp before upload: $uploadcurtime"
++
++    updatedfile=`echo $file | sed "s/$corefiletime/$uploadcurtime/g"`
++    logMessage "$DUMP_NAME file to be uploaded: `echo $updatedfile`"
++
++    if [ -f $WORKING_DIR"/"$file ]; then
++        logMessage "Renaming the $DUMP_NAME file under $WORKING_DIR"
++        logMessage "mv $WORKING_DIR"/"$file $WORKING_DIR"/"$updatedfile"
++        mv $WORKING_DIR"/"$file $WORKING_DIR"/"$updatedfile
++        IPQ_DUMP_FILENAME=$updatedfile
++        logMessage "IPQ core dump filename to upload : $IPQ_DUMP_FILENAME"
++    else
++        logMessage "$DUMP_NAME file: $file not found under $WORKING_DIR folder..!!!"
++    fi
++
++    count=`find "$WORKING_DIR" -name "$IPQ_DUMP_FILENAME" | wc -l`
++    if [ $count -eq 0 ]; then logMessage "ERROR:UPLOAD_FAILED: ${IPQ_DUMP_FILENAME} not present in dir:${WORKING_DIR} for upload !!" ; exit 0; fi
++
++    crashupload_server_url=`syscfg get crashupload-server-url`
++    if [ "$BOX_TYPE" != "ipq" ]; then
++	cleanup
++    fi
++    
++    logMessage "Attempting crashupload to the the server $crashupload_server_url"
++    if [ "$DEVICE_TYPE" = "broadband" ];then
++    	    ipq_http_upload $IPQ_DUMP_FILENAME
++    fi
++    return $ipq_upload_status
++}
++
++ipq_http_upload()
++{
++	local dump_file=$1
++	crashupload_url=`syscfg get crashupload-server-url`
++	ipq_upload_status=127
++	logMessage "curl -f -X PUT --upload-file "$dump_file" "$crashupload_url""
++	curl -f -X PUT --upload-file "$dump_file" "$crashupload_url"
++	ipq_upload_status=$?
++	if [ $ipq_upload_status -eq 0 ]; then
++		logMessage "Crashupload of $DUMP_NAME to local HTTP server is successful !!"
++	else
++		logMessage "Crashupload of $DUMP_NAME to local HTTP server failed with error code $ipq_upload_status"
++	fi
++	return $ipq_upload_status
++}
+ 
+ saveDump()
+ {
+@@ -991,13 +1104,21 @@ processDumps()
+ 		    if [ "$DEVICE_TYPE" = "hybrid" ] || [ "$DEVICE_TYPE" = "mediaclient" ]; then
+                          #Assignee crashedUrlFile only if the file exist to avoid tar errors.
+                         [ -f "$LOG_PATH/crashed_url.txt" ] && crashedUrlFile="$LOG_PATH/crashed_url.txt"
+-                        files="$VERSION_FILE $CORE_LOG $crashedUrlFile"
++                        files="$VERSION_FILE $messagesTxtFile $appStatusLogFile $appLogFile $cefLogFile $CORE_LOG $crashedUrlFile"
+                         add_crashed_log_file $files		    
+-                        nice -n 19 tar -zcvf $tgzFile $dumpName $files 2>&1 | logStdout
++			if [ "$BOX_TYPE" = "ipq" ];then
++				tar -zcvf $tgzFile $dumpName $files 2>&1 | logStdout
++			else
++	                        nice -n 19 tar -zcvf $tgzFile $dumpName $files 2>&1 | logStdout
++			fi
+                     elif [ "$DEVICE_TYPE" = "broadband" ] || [ "$DEVICE_TYPE" = "extender" ]; then
+                         files="$tgzFile $dumpName $VERSION_FILE $CORE_LOG"
+                         add_crashed_log_file $files
+-                        nice -n 19 tar -zcvf $files 2>&1 | logStdout		    
++			if [ "$BOX_TYPE" = "ipq" ];then
++				tar -zcvf $tgzFile $dumpName $files 2>&1 | logStdout
++			else
++	                        nice -n 19 tar -zcvf $files 2>&1 | logStdout		    
++			fi
+ 		    fi
+              fi
+ 	       if [ $? -eq 0 ]; then
+@@ -1011,7 +1132,11 @@ processDumps()
+                     [ "$IS_T2_ENABLED" == "true" ] && t2CountNotify "SYST_WARN_CompFail"
+                     OUT_FILES="$dumpName"
+ 		    [ "$DUMP_FLAG" == "1" ] && copy_log_files_tmp_dir $logfiles || copy_log_files_tmp_dir $files
+-	            nice -n 19 tar -zcvf $tgzFile $OUT_FILES 2>&1 | logStdout
++		    if [ "$BOX_TYPE" = "ipq" ];then
++		    	tar -zcvf $tgzFile $OUT_FILES 2>&1 | logStdout
++		    else
++	                nice -n 19 tar -zcvf $tgzFile $OUT_FILES 2>&1 | logStdout
++		    fi
+                     if [ $? -eq 0 ]; then
+                        logMessage "Success Compressing the files, $tgzFile $OUT_FILES"
+                     else
+@@ -1065,8 +1190,13 @@ processDumps()
+             else
+                 logMessage "Coredump File `echo $f`"
+             fi
+-            S3_FILENAME=`echo ${f##*/}`
+-            count=1
++	    if [ "$BOX_TYPE" = "ipq" ] && [ "$ENABLE_CRASHUPLOAD_TO_HTTP" = "1" ]; then
++	    	IPQ_DUMP_FILENAME=$f
++		upload_count=0
++	    else
++	        S3_FILENAME=`echo ${f##*/}`
++          	count=1
++	    fi
+             
+             # check the network
+             if [ "$DEVICE_TYPE" != "broadband" ] && [ "$DUMP_NAME" = "minidump" -a $NoNetwork -eq 1 ]; then
+@@ -1085,91 +1215,148 @@ processDumps()
+                     return
+                 fi
+             fi
+-            # upload to S3 amazon first
+-            ORGINAL_FILENAME="$(echo $S3_FILENAME)"
+-            S3_FILENAME=$(echo "$S3_FILENAME" | sed -e 's/<#=#>/_/g')
++	    if [ "$BOX_TYPE" = "ipq" ] && [ "$ENABLE_CRASHUPLOAD_TO_HTTP" = "1" ]; then
++		# upload to ipq_upload first
++		ORGINAL_FILENAME="$(echo $IPQ_DUMP_FILENAME)"
++		IPQ_DUMP_FILENAME=$(echo "$IPQ_DUMP_FILENAME" | sed -e 's/<#=#>/_/g')
++	    else
++	        # upload to S3 amazon first
++         	ORGINAL_FILENAME="$(echo $S3_FILENAME)"
++                S3_FILENAME=$(echo "$S3_FILENAME" | sed -e 's/<#=#>/_/g')
++	    fi
+             
+-            if [ "$ORGINAL_FILENAME" = "$S3_FILENAME" ];then
+-                ORGINAL_FILENAME=""
+-            else
+-                mv $ORGINAL_FILENAME $S3_FILENAME
+-            fi
++	    if [ "$BOX_TYPE" = "ipq" ] && [ "$ENABLE_CRASHUPLOAD_TO_HTTP" = "1" ]; then
++	    	if [ "$ORGINAL_FILENAME" = "$IPQ_DUMP_FILENAME" ];then
++			ORGINAL_FILENAME=""
++		else
++			mv $ORGINAL_FILENAME $IPQ_DUMP_FILENAME
++		fi
++	    else
++            	if [ "$ORGINAL_FILENAME" = "$S3_FILENAME" ];then
++                	ORGINAL_FILENAME=""
++            	else
++                	mv $ORGINAL_FILENAME $S3_FILENAME
++            	fi
++	    fi
+             
+-            logMessage "[$0]: $count: $DUMP_NAME S3 Upload "
+-	    if [ -f /lib/rdk/uploadDumpsToS3.sh ]; then
+-                echo "$WORKING_DIR $partnerId $DUMP_NAME $DEVICE_TYPE $VERSION_FILE $encryptionEnable $EnableOCSPStapling $EnableOCSP $TLS $BUILD_TYPE $modNum ${CURL_LOG_OPTION}" > /tmp/uploadtos3params
+-                uploadToS3 "`echo $S3_FILENAME`" 
+-                status=$?
+-		rm /tmp/uploadtos3params
++	
++	    if [ "$BOX_TYPE" = "ipq" ] && [ "$ENABLE_CRASHUPLOAD_TO_HTTP" = "1" ]; then
++	    	logMessage "[$0]: $upload_count: $DUMP_NAME IPQ Upload "
++		ipq_upload $IPQ_DUMP_FILENAME
++		rc=$?
++		while [ $upload_count -lt 3 ]
++		do
++			if [ -f /etc/waninfo.sh ]; then
++				ARM_INTERFACE=$(getWanInterfaceName)
++			fi
++			
++			# ipq_upload  fail over recovery
++			upload_count=$((upload_count + 1))
++			if [ "$ipq_upload_status" -ne 0 ];then
++				logMessage "[$0]: ipq_upload Execution Status: $rc, ipq_Upload of $DUMP_NAME Failed"
++				logMessage "[$0]: Retry $upload_count, $DUMP_NAME ipq Upload"
++				sleep 2
++				ipq_http_upload $IPQ_DUMP_FILENAME
++				rc=$?
++			else
++				logMessage "[$0]: IPQ Crashupload successful"
++				break
++			fi
++		done
+ 	    else
+-                # A secure upload logic is required to upload the crash dumps to the cloud database server.
+-	   	# The upload script can take in parameters such as Device model, upload options related to security and the dump file to be uploaded
+-       		# The return value from the upload logic can be checked to determine a successful coredump upload to server.
+-	   	# Retries can be triggered at regular intervals if needed, in case the upload fails at the initial try.
+-       		echo "A secure core/minidump upload logic can be implemented here to upload the crash dumps to cloud database."
+-		echo "Parameters such as device type, secure upload options and the file to be uploaded can be passed to the upload function/script."
++            	logMessage "[$0]: $count: $DUMP_NAME S3 Upload "
++	    	if [ -f /lib/rdk/uploadDumpsToS3.sh ]; then
++                	echo "$WORKING_DIR $partnerId $DUMP_NAME $DEVICE_TYPE $VERSION_FILE $encryptionEnable $EnableOCSPStapling $EnableOCSP $TLS $BUILD_TYPE $modNum ${CURL_LOG_OPTION}" > /tmp/uploadtos3params
++                	uploadToS3 "`echo $S3_FILENAME`" 
++                	status=$?
++			rm /tmp/uploadtos3params
++	    	else
++                	# A secure upload logic is required to upload the crash dumps to the cloud database server.
++	   		# The upload script can take in parameters such as Device model, upload options related to security and the dump file to be uploaded
++       			# The return value from the upload logic can be checked to determine a successful coredump upload to server.
++	   		# Retries can be triggered at regular intervals if needed, in case the upload fails at the initial try.
++       			echo "A secure core/minidump upload logic can be implemented here to upload the crash dumps to cloud database."
++			echo "Parameters such as device type, secure upload options and the file to be uploaded can be passed to the upload function/script."
++	    	fi
++            	while [ $count -le 3 ]
++            	do
++                	if [ -f /etc/waninfo.sh ]; then
++                    		ARM_INTERFACE=$(getWanInterfaceName)
++                	fi
++
++                	# S3 amazon fail over recovery
++			count=$(( count +1))
++                	if [ $status -ne 0 ];then
++                     		logMessage "[$0]: Execution Status: $status, S3 Amazon Upload of $DUMP_NAME Failed"
++                     		logMessage "[$0]: $count: (Retry), $DUMP_NAME S3 Upload"
++                     		sleep 2
++		     		if [ -f /lib/rdk/uploadDumpsToS3.sh ]; then
++                         		echo "$WORKING_DIR $partnerId $DUMP_NAME $DEVICE_TYPE $VERSION_FILE $encryptionEnable $EnableOCSPStapling $EnableOCSP $TLS $BUILD_TYPE $modNum ${CURL_LOG_OPTION}" > /tmp/uploadtos3params
++                         		uploadToS3 "`echo $S3_FILENAME`"
++                         		status=$?
++			 		rm /tmp/uploadtos3params
++		     		else
++       			 		# A secure upload logic is required to upload the crash dumps to the cloud database server.
++	   		 		# The upload script can take in parameters such as Device model, upload options related to security and the dump file to be uploaded
++       			 		# The return value from the upload logic can be checked to determine a successful coredump upload to server.
++	   		 		# Retries can be triggered at regular intervals if needed, in case the upload fails at the initial try.
++       		         		echo "A secure core/minidump upload logic can be implemented here to upload the crash dumps to cloud database."
++		  	 		echo "Parameters such as device type, secure upload options and the file to be uploaded can be passed to the upload function/script."
++		     		fi
++                	else
++                     		logMessage "[$0]: $DUMP_NAME uploadToS3 SUCESS: status: $status"
++		     		if [ "$DUMP_NAME" == "minidump" ] && [ "$IS_T2_ENABLED" == "true" ]; then
++			     		t2CountNotify "SYST_INFO_minidumpUpld"
++		     		fi
++                     		break
++                	fi
++            	done
++	    fi
++	    
++	    if [ "$BOX_TYPE" = "ipq" ] && [ "$ENABLE_CRASHUPLOAD_TO_HTTP" = "1" ]; then
++	    	if [ "$ipq_upload_status" -ne 0 ];then
++			logMessage "[$0]:ipq_upload of $DUMP_NAME Failed..!"
++			logMessage "Check and save the recent dumps $IPQ_DUMP_FILENAME"
++			saveCoreDump
++			echo 1 > "$upload_flag"
++			logMessage "[$0] Aborting upload .... !!!"
++			break
++		else
++			logMessage "[$0]: ipq_upload of $DUMP_NAME Success"
++			ORGINAL_FILENAME=""
++			logMessage "Removing file $IPQ_DUMP_FILENAME"
++			rm -f $IPQ_DUMP_FILENAME
++			logUploadTimestamp
++		fi
++	    else
++            	if [ $status -ne 0 ];then
++                  	logMessage "[$0]: S3 Amazon Upload of $DUMP_NAME Failed..!"
++                 	if [  "$DUMP_NAME" == "minidump" ]; then
++                      		logMessage "Check and save the dump $S3_FILENAME"
++                      		saveDump "$ORGINAL_FILENAME"
++                  	else
++                      		logMessage "Removing file $S3_FILENAME"
++                      		rm -f $S3_FILENAME
++                  	fi
++                  	exit 1
++            	else
++                  	echo "[$0]: Execution Status: $status, S3 Amazon Upload of $DUMP_NAME Success"
++            	fi
++            	ORGINAL_FILENAME=""
++            	logMessage "Removing file $S3_FILENAME"
++            	rm -f $S3_FILENAME
++            	logUploadTimestamp
+ 	    fi
+-            while [ $count -le 3 ]
+-            do
+-                if [ -f /etc/waninfo.sh ]; then
+-                    ARM_INTERFACE=$(getWanInterfaceName)
+-                fi
+-
+-                # S3 amazon fail over recovery
+-		count=$(( count +1))
+-                if [ $status -ne 0 ];then
+-                     logMessage "[$0]: Execution Status: $status, S3 Amazon Upload of $DUMP_NAME Failed"
+-                     logMessage "[$0]: $count: (Retry), $DUMP_NAME S3 Upload"
+-                     sleep 2
+-		     if [ -f /lib/rdk/uploadDumpsToS3.sh ]; then
+-                         echo "$WORKING_DIR $partnerId $DUMP_NAME $DEVICE_TYPE $VERSION_FILE $encryptionEnable $EnableOCSPStapling $EnableOCSP $TLS $BUILD_TYPE $modNum ${CURL_LOG_OPTION}" > /tmp/uploadtos3params
+-                         uploadToS3 "`echo $S3_FILENAME`"
+-                         status=$?
+-			 rm /tmp/uploadtos3params
+-		     else
+-       			 # A secure upload logic is required to upload the crash dumps to the cloud database server.
+-	   		 # The upload script can take in parameters such as Device model, upload options related to security and the dump file to be uploaded
+-       			 # The return value from the upload logic can be checked to determine a successful coredump upload to server.
+-	   		 # Retries can be triggered at regular intervals if needed, in case the upload fails at the initial try.
+-       		         echo "A secure core/minidump upload logic can be implemented here to upload the crash dumps to cloud database."
+-		  	 echo "Parameters such as device type, secure upload options and the file to be uploaded can be passed to the upload function/script."
+-		     fi
+-                else
+-                     logMessage "[$0]: $DUMP_NAME uploadToS3 SUCESS: status: $status"
+-		     if [ "$DUMP_NAME" == "minidump" ] && [ "$IS_T2_ENABLED" == "true" ]; then
+-			     t2CountNotify "SYST_INFO_minidumpUpld"
+-		     fi
+-                     break
+-                fi
+-            done
+-            if [ $status -ne 0 ];then
+-                  logMessage "[$0]: S3 Amazon Upload of $DUMP_NAME Failed..!"
+-                  if [  "$DUMP_NAME" == "minidump" ]; then
+-                      logMessage "Check and save the dump $S3_FILENAME"
+-                      saveDump "$ORGINAL_FILENAME"
+-                  else
+-                      logMessage "Removing file $S3_FILENAME"
+-                      rm -f $S3_FILENAME
+-                  fi
+-                  exit 1
+-            else
+-                  echo "[$0]: Execution Status: $status, S3 Amazon Upload of $DUMP_NAME Success"
+-            fi
+-            ORGINAL_FILENAME=""
+-            logMessage "Removing file $S3_FILENAME"
+-            rm -f $S3_FILENAME
+-            logUploadTimestamp
+         fi
+     done
+ }
+ 
+ for j in 1 2 3; do
+      dump_files=$(find . -name "$DUMPS_EXTN" | head -n1)
+-     if [ -z "$dump_files" ]; then
++     if [ -z "$dump_files" ] || [ -f "$upload_flag" ]; then
+             break
+      fi
+         processDumps
+ done
+ 
+ finalize
+-
+-- 
+2.25.1
+

@@ -1,0 +1,204 @@
+diff --git a/src/mod_cgi.c b/src/mod_cgi.c
+--- a/src/mod_cgi.c
++++ b/src/mod_cgi.c
+@@ -16,6 +16,10 @@
+ #include "sys-mmap.h"
+ #include "sys-socket.h"
+ # include <sys/wait.h>
++#if defined(_COSA_QCA_ARM_)
++# include <sys/file.h>
++# include <fcntl.h>
++#endif
+ 
+ #include <unistd.h>
+ #include <errno.h>
+@@ -56,7 +59,7 @@
+ } env_accum;
+ 
+ typedef struct {
+-	struct { pid_t pid; void *ctx; } *ptr;
++	struct { pid_t pid; void *ctx; int jst_slot_fd; } *ptr;
+ 	size_t used;
+ 	size_t size;
+ } buffer_pid_t;
+@@ -92,8 +95,54 @@
+ 	buffer *cgi_handler;      /* dumb pointer */
+ 	http_response_opts opts;
+ 	plugin_config conf;
++#if defined(_COSA_QCA_ARM_)
++	int jst_slot_fd;
++#endif
+ } handler_ctx;
+ 
++#define CGI_CREATE_JST_LIMIT -2
++
++#if defined(_COSA_QCA_ARM_)
++#define RDK_JST_CGI_MAX_PROCS 2
++#define RDK_JST_CGI_SLOT_PATH "/tmp/lighttpd-jst-cgi-slot-%u.lock"
++
++static int cgi_is_jst_handler(const buffer *cgi_handler) {
++	return cgi_handler
++	    && !buffer_string_is_empty(cgi_handler)
++	    && 0 == strcmp(cgi_handler->ptr, "/usr/sbin/jst");
++}
++
++static void cgi_jst_slot_release(int *slot_fd) {
++	if (*slot_fd >= 0) {
++		close(*slot_fd);
++		*slot_fd = -1;
++	}
++}
++
++static int cgi_jst_slot_acquire(handler_ctx *hctx) {
++	int slot;
++
++	hctx->jst_slot_fd = -1;
++	for (slot = 0; slot < RDK_JST_CGI_MAX_PROCS; ++slot) {
++		char path[sizeof(RDK_JST_CGI_SLOT_PATH) + 16];
++		int fd;
++
++		(void)snprintf(path, sizeof(path), RDK_JST_CGI_SLOT_PATH, slot);
++		fd = open(path, O_RDWR | O_CREAT | O_CLOEXEC, 0600);
++		if (fd < 0) continue;
++
++		if (0 == flock(fd, LOCK_EX | LOCK_NB)) {
++			hctx->jst_slot_fd = fd;
++			return 0;
++		}
++
++		close(fd);
++	}
++
++	return CGI_CREATE_JST_LIMIT;
++}
++#endif
++
+ static handler_ctx * cgi_handler_ctx_init(void) {
+ 	handler_ctx *hctx = calloc(1, sizeof(*hctx));
+ 
+@@ -102,6 +151,9 @@
+ 	hctx->response = chunk_buffer_acquire();
+ 	hctx->fd = -1;
+ 	hctx->fdtocgi = -1;
++#if defined(_COSA_QCA_ARM_)
++	hctx->jst_slot_fd = -1;
++#endif
+ 
+ 	return hctx;
+ }
+@@ -156,7 +208,14 @@
+ 	}
+ 
+ 
+-	if (r->ptr) free(r->ptr);
++	if (r->ptr) {
++#if defined(_COSA_QCA_ARM_)
++		size_t i;
++		for (i = 0; i < r->used; ++i)
++			cgi_jst_slot_release(&r->ptr[i].jst_slot_fd);
++#endif
++		free(r->ptr);
++	}
+ 	free(p->env.ptr);
+ 	free(p->env.offsets);
+ 	free(p->env.eptr);
+@@ -246,7 +305,8 @@
+ }
+ 
+ 
+-static void cgi_pid_add(plugin_data *p, pid_t pid, void *ctx) {
++static void cgi_pid_add(plugin_data *p, pid_t pid, void *ctx,
++                        int jst_slot_fd) {
+ 	buffer_pid_t *r = &(p->cgi_pid);
+ 
+ 	if (r->size == 0) {
+@@ -261,6 +321,7 @@
+ 
+ 	r->ptr[r->used].pid = pid;
+ 	r->ptr[r->used].ctx = ctx;
++	r->ptr[r->used].jst_slot_fd = jst_slot_fd;
+ 	++r->used;
+ }
+ 
+@@ -752,14 +813,27 @@
+ 		}
+ 	}
+ 
++#if defined(_COSA_QCA_ARM_)
++	if (cgi_is_jst_handler(cgi_handler)) {
++		int rc = cgi_jst_slot_acquire(hctx);
++		if (rc != 0) return rc;
++	}
++#endif
++
+ 	if (pipe_cloexec(to_cgi_fds)) {
+ 		log_error_write(srv, __FILE__, __LINE__, "ss", "pipe failed:", strerror(errno));
++#if defined(_COSA_QCA_ARM_)
++		cgi_jst_slot_release(&hctx->jst_slot_fd);
++#endif
+ 		return -1;
+ 	}
+ 	if (pipe_cloexec(from_cgi_fds)) {
+ 		close(to_cgi_fds[0]);
+ 		close(to_cgi_fds[1]);
+ 		log_error_write(srv, __FILE__, __LINE__, "ss", "pipe failed:", strerror(errno));
++#if defined(_COSA_QCA_ARM_)
++		cgi_jst_slot_release(&hctx->jst_slot_fd);
++#endif
+ 		return -1;
+ 	}
+ 	fdevent_setfd_cloexec(to_cgi_fds[1]);
+@@ -825,6 +899,9 @@
+ 		close(from_cgi_fds[1]);
+ 		close(to_cgi_fds[0]);
+ 		close(to_cgi_fds[1]);
++#if defined(_COSA_QCA_ARM_)
++		cgi_jst_slot_release(&hctx->jst_slot_fd);
++#endif
+ 		return -1;
+ 	} else {
+ 		if (-1 != dfd) close(dfd);
+@@ -836,7 +913,16 @@
+ 
+ 		++srv->cur_fds;
+ 
+-		cgi_pid_add(p, hctx->pid, hctx);
++		cgi_pid_add(p, hctx->pid, hctx,
++#if defined(_COSA_QCA_ARM_)
++		            hctx->jst_slot_fd
++#else
++		            -1
++#endif
++		            );
++#if defined(_COSA_QCA_ARM_)
++		hctx->jst_slot_fd = -1; /* ownership transferred to cgi_pid */
++#endif
+ 
+ 		if (0 == con->request.content_length) {
+ 			close(to_cgi_fds[1]);
+@@ -1012,8 +1098,9 @@
+ 	}
+ 
+ 	if (-1 == hctx->fd) {
+-		if (cgi_create_env(srv, con, p, hctx, hctx->cgi_handler)) {
+-			con->http_status = 500;
++		const int cgi_rc = cgi_create_env(srv, con, p, hctx, hctx->cgi_handler);
++		if (cgi_rc) {
++			con->http_status = (cgi_rc == CGI_CREATE_JST_LIMIT) ? 503 : 500;
+ 			con->mode = DIRECT;
+ 
+ 			return HANDLER_FINISHED;
+@@ -1036,8 +1123,11 @@
+         handler_ctx *hctx;
+         if (pid != p->cgi_pid.ptr[i].pid) continue;
+ 
+-        hctx = (handler_ctx *)p->cgi_pid.ptr[i].ctx;
+-        if (hctx) hctx->pid = -1;
++		hctx = (handler_ctx *)p->cgi_pid.ptr[i].ctx;
++#if defined(_COSA_QCA_ARM_)
++		cgi_jst_slot_release(&p->cgi_pid.ptr[i].jst_slot_fd);
++#endif
++		if (hctx) hctx->pid = -1;
+         cgi_pid_del(p, i);
+ 
+         if (WIFEXITED(status)) {

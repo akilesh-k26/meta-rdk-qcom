@@ -1,0 +1,1 @@
+SUBSYSTEM=="devcoredump",ENV{ACTION}=="add", RUN+="/bin/sh /lib/wifi/00-q6dump"
